@@ -3,234 +3,234 @@
 
 This are the changes made to the ROM during 2015
 All the changes made by RR can be seen on 
-#[RR changelog](https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/lollipop5.1/CHANGELOG.mkdn)
+#[RR changelog](https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
 
-#[CM changelog](http://www.cmxlog.com/12.1/quark/)
+#[The Marshmallow changelog included all most all the changes made for quark on Lollipop RR, click here to see it all](https://github.com/bhb27/android_device_motorola_quark/wiki/Changelog-L)
+some are:
+* Add Notification Led (ported from NX)
+* "Dark mode" enable the lowest brightness level supported. I really like this feature, long time wanna to implemented...
+* Low Brightness at boot (boot logo and boot animation), using now 1/4 of max value, the device uses max Brightness possible at boot really necessary, as this generates a lot of heat and power draw.* improve led blink on and off default time (1 on 9 off)in seconds.
+* Add Motorola apps play store props and permissions (the user now can install almost all moto app from paly)
+* Media_profiles Fix Slow motion on Moto camera
+* and many many more fix, improves and features...
 
-Some changes of BHB27 Kernel are in the ROM but very little as I keep the RR kernel as close to CM-stock kernel [BHB27 Kernel changelog](https://github.com/bhb27/android_kernel_motorola_apq8084/wiki/Changelog) if you wanna a improve experience and more control try that kernel.
 ===================
-20160313
+Marshmallow Quark RR changelog
+===================
+
+===================
+Jul-20-2016
 ====================
+* Included the latest Version of BHB27 Kernel Adiutor 0.9.9.4.+14
+* Fix fstab to not have problem after erase of data partition via fastboot
+* Overlay add Verizon-specific config overlay (General improves to LTE, MMS and tethering for VZW users)
+* Update build.fingerprint of xt1225 singlela to 6.0.1
+* Cmactions: Fix Gestures at first boot (no need to disable then enable wave and pick featuring they will work when Ambient display is enable)
+* Remove busybox, adapt start scripts to run on .sh
+* Patch the ROM for no gapps situation, If the user choose not to flash gapps some app will not install/restore/run, add a patch to prevent that.
+* Fix Verizon firmware load, some was not load during the build process (this may help LTE signal and battery discharge)
+* Add missing Adaway libs and Fix webserver
+* Use google libs to fix CM Keyboard gesture typing when there is no gapps install
+* Included all the changes of [ResurrectionRemix - v5.7.1]
+(https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
+* Included the latest CM13.0 and RR Marshmallow changes and Bugs Fix's
+* [XDA Post]()
+
+===================
+Jun-28-2016
+====================
+* Included the latest Version of BHB27 Kernel Adiutor 0.9.9.4.+12
+* Included the latest CM13.0 and RR Marshmallow changes and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page241#post67519782)
+
+===================
+Jun-22-2016
+====================
+* Included the latest Version of BHB27 Kernel Adiutor 0.9.9.4.+11
+* Included all the changes of [ResurrectionRemix - v5.7.0]
+(https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
+* Included the latest CM13.0 and RR Marshmallow changes and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page229#post67442014)
+
+===================
+Jun-14-2016
+====================
+* Included the latest android version + CM13.0 and RR Marshmallow changes and Bugs Fix's
+
+===================
+Jun-07-2016
+====================
+* Included the latest CM13.0 and RR Marshmallow changes and Bugs Fix's
+
+===================
+May-25-2016
+====================
+* Included all the changes of [ResurrectionRemix - v5.6.9]
+(https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
+* Enable VoLTE [Included a zip with the VoLTE files from verizon](https://www.androidfilehost.com/?fid=24545065934258912)
+* Included the new CM browser Gello
+* Included the latest android version/updates + latest CM13.0 and RR Marshmallow changes and Bugs Fix's
+
+* Kernel updates:
+* Input_boost_ms to 500 for better performance.
+* General Linux Updates
+
+===================
+May-16-2016
+====================
+* Included the latest android version + latest CM13.0 and RR Marshmallow changes and Bugs Fix's
+* Remove chop-chop from gestures
+CM developer has update the libs to Moto soak 3 and Motorola has removed the chop-chop sensor 
+
+* Kernel updates:
+* Update wifi driver to Release 4.4.23.22
+* General Linux Updates
+* Set CONFIG_HZ to 300, like google did to N6 performance improves
+* Correct a few direct references to HZ
+* Set S2W timeout to 900ms to correct not working direction after lates changes.
+
+===================
+20160509
+====================
+* Included all the changes of [ResurrectionRemix - v5.6.8](https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
+* Included the latest android version + latest CM13.0 and RR Marshmallow changes and Bugs Fix's
+
+=================
+20160501
+====================
+* Included the  latest CM13.0 and RR Marshmallow changes and Fix's
+
+=================
+20160425
+====================
+* Selinux prevent it from block users app or init scripts, no need to user to ever change it state selinux now will not denied a thing.
+* Included latest CAF 8084 changes to the kernel
+* Better adapt init files for Marshmallow #2
+* Included the latest android version + latest CM13.0 and RR Marshmallow changes and Fix's
+
+===================
+20160414
+====================
+* Stable for now as every featuring is working.
+* included all the changes of [ResurrectionRemix - v5.6.7](https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
+* Fix Screen Rec
+* Fix Snapchat video recording
+* Fix Whatsapp camera glitch
+* Also fix others app bugs that are related to video and or camera
+* Selinux fix some new denials
+* Included all the latest CM13.0 and RR Marshmallow changes and Fix's
+
+===================
+20160407
+====================
+* Wip almost stable.
+* Fix auto brightness (adaptive brightness)
+* Fix HDR sequential shots
+* Update media profiles from moto MM
+* Included all the latest Android, CM13.0 and RR Marshmallow changes and Fix's
+* CM developer has improve and fix some things, like... torch, USB related, Radio, camera, sensor, etc... and add some blobs from Moto 6.0.1 ...
+* RR included a new android welcome optimization screen
+* Included the latest android version.
+* very minor things to Fix to 100% stable build.
+
+===================
+20160404
+====================
+* Wip almost stable.
+* included all the changes of [ResurrectionRemix - v5.6.6]
+* Broke auto brightness (Will Fix on a next build)
+* Stock Kernel improves, Fix simple_ondemand GPU_GOV, Disable ondemand CPU_GOV as it is broke.
+* Add DT2W and S2W to stock kernel, enable it via BHB27 Kernel adiutor app
+* General android improves.
+* Included the latest version of BHB27 Kernel adiutor 0.9.9.4.+6
+* Included all the latest Android, CM13.0 and RR Marshmallow changes and Fix's
+
+===================
+20160308
+====================
+* Wip almost stable.
+* included all the changes of [ResurrectionRemix - v5.6.5](https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
+* Replace Kernel Adiutor by BHB27 Kernel Adiutor, integrate BHB27 KA to the ROM settings performance, and Kernel adiutor tile
+* Fix About a phone CPU and RAM (again)
+* Included all the latest CM13.0 and RR Marshmallow changes and Fix's
+
+===================
+20160308
+====================
+* Wip almost stable.
+* General Improve to the ROM.
+* Improve media libs.
+* Minor improve to radio networks on XT1225
+* Building busybox. (if the user need busybox can now uninstall and remove it as the kernel building will do the job)
+* Fix Init.d Support
+* Selinux improves
+* Set Sync Threshold to 300Mhz to prevent CPU Over Heating
+* Included all the latest CM13.0 and RR Marshmallow changes and Fix's
+* All the changes from the lates android-6.0.1_r17 from google
+* Update toolchains 
+* About a phone CPU and RAM bug is back but is just a display bug will be fix on the next update...
+
+===================
+20160302
+====================
+* Wip almost stable.
+* General Improve to the ROM.
+* Included missing libs.
+* Included a Fix do flashlight/torch (the feature is not perfect yet, some times it have a delay usually the 1° time you try but works, some time the QS flashlight tile disappear... a reboot may fix the tile)
+* Included all the latest CM13.0 and RR Marshmallow changes and Fix's
+
+===================
+20160228
+====================
+* Wip 
+* General Improve to the ROM...
+* Included all the lates CAF changes to M stock kernel Over 150 changes specific to apq8084 chipset:
+wifi, netlink, msm: vidc, net: msm_rmnet, wcd9xxx, diag, nl80211, netfilter, msm: wlan, neigh, msm camera ISP, net: ping, net: ipv6, net: ipv4, cfg80211, dwc3: gadget, seccomp, arch arm, iommu: msm, usb: dwc3-msm, avtimer etc...
+* Update media codecs profiles
+* Included all the latest CM13.0 and RR Marshmallow changes and Fix's
+* There is a general improve on the performance of RR and some new features included, full change-log when 5.6.5 is released. I have not fix any of the to do bug list in this version...
+
+===================
+20160223
+====================
+* Wip 
+* Fix Cellular Preferred network type change.
+* Set default network preference
+* Set radio access family
+* Minor Improve to the wifi..
+* General Improve to the ROM...
+* Included all the latest CM13.0 and RR Marshmallow changes and Fix's
+
+===================
+20160220
+====================
+* Wip 
+* Fix about a phone display of CPU and RAM
+* Included the last version of wifi driver qcacld-2.0 4.4.23.18
+* Improve the wifi driver, remove any featuring that may be the couse of wifi bug to some users
+* Enable CPUSETS
+* General Improve to the ROM...
+* Included all the latest CM13.0 and RR Marshmallow changes and Fix's
+
+===================
+20160218
+====================
+* Wip 
+* Enable HW keys on setting/buttons and in the tiles
 * Fix Video Rec sound
 * TCP buffers improves
-* Fix default network preference
-* Include all the CM updates to the RR source
-* Included the latest version of android 5.1.1 R35 LMY49H and android security pack
-* init: power set sync_threshol to 300 void over heating
-* Building busybox. (if the user need busybox can now uninstall and remove it as the kernel building will do the job)
-* Give user full Init.d Support even if the ROM init.d is broken
-* Improve USB_OTG
-* Replace Kernel Adiutor by BHB27 Kernel Adiutor, integrate BHB27 KA to the ROM settings configurations performance tuning Kernel, and Kernel adiutor tile
-* General Improve to the ROM
+* Clean the ROM remove unneeded not working features and app.
+* Improve TCP buffers
+* Improve default network/radio attributes preference
+* Included all the latest CM13.0 and RR Marshmallow changes and Fix's
 
 ===================
-20160203
+20160216
 ====================
-* Fix on screen navigation bar buttons on landscape
-* Small carrier label on lock screen
-* Update Lollipop to 5.1.1_r34 - LMY49G
-* Update Display libs
-* Included my Kernel auditor local V +03
-* Included all the latest CM 12.1 source updates.
-* Update Kernel GCC tool-chains UBERTC-4.8.5-20160201 (start again to use uber for Kernel)
-* Update ROM GCC tool-chains UBERTC-5.3.1-20160201
+* **1° released of RR Marshmallow for Quark WIP**
+* Fix USB OTG
+* Fix camcorder in mixer_paths
+* Included all the changes made for quark on Lollipop RR
+* Included all Fix and improves made to M by CM dev.
 
-===================
-20160128
-====================
-* Fix the Netflix app bug that occurs to some users: If this happens to someone again let me know.
-* Major Update to the Media Libs to prevent any video app to produce bugs, and improve a lot the media reproduction.
-* Update to improve display libs
-* Included kernel media and video drivers updates to support Fix the Netflix app bug.
-* Included all the latest CM 12.1 source updates.
-
-===================
-20160125
-====================
-* Included the CM fix for distorted image for some app like web.whatsapp.com
-* Improve display lib to see if that improves the bug to some users on Netflix
-* Use Stock google GCC 4.8 to build the kernel to keep the modules and kernel close to stock 5.1 blobs and CM source, this prevent incompatibility and minor error.
-* Included all the latest CM 12.1 source updates.
-
-
-===================
-20160120
-====================
-* Improve ambient display: Add more option to time settings Fade in and out 200ms to 3S, Visible duration 1s to 10s, Improve the pulse time to much new times.
-* Include some missing lib from Moto 5.1
-* Fix some minor Bugs from app's (Dialer, Contacts and Mms)
-* Fix Proximity speaker on Dialer app.
-* Included all the latest CM 12.1 source updates.
-
-===================
-20160113
-====================
-* Used the latest stable UBERTC tool-chains V 5.3.1-20160110 (before I used 4.9.4) to build the ROM Lets see how this can affect positively the ROM.
-* Update Kernel GCC tool-chains UBERTC-4.8.5-20160110
-* Included CM updates to Bluetooth call's (Fix a Bluetooth bug that only happens to some users)
-* Included all the latest CM 12 source updates.
-* RR developers are not updating the 5.1.1 source because they are focus only on android M source, but today the source is 100% update as I did all the updates possible to 5.1.1 source manually.
-
-===================
-20160108
-====================
-* Update media_codecs.xml improve video codecs
-* Fix geofenceServicesProvider a bug that may affect some GPS app.
-* Update android to 5.1.1_r33 LMY49F
-* Included all the latest CM 12 source updates.
-
-===================
-20160104
-====================
-* Disable VoLTE for Verizon until IMS is supported, the not working VoLTE config may cause bugs.
-* Remove all the VoLTE ims rcs verizon app
-* Remove MotoGeofence replace it function by com.qualcomm.location (com.qualcomm.location is the default geofence app on CM source)
-* Enable Bluetooth low energy, our device seems to have the capability to use it.
-* Re enable user aware display feature include some build.prop lines to better support it.
-* Audio fix, resolve audio bug's for some apps (Antuto 6 and horizon chase truncated sound fix (maybe other app had this bug), call rec fix.)
-* Give a 6 DB bost to all audio in and out
-* Enable call rec to telephony app
-* Clean vendor foder remove unnecessary files
-* Clean the ROM remove unnecessary app (all wallpapers app, email, printspooler and browser app)
-* Made the ROM zip under 220Mb
-
-===================
-20151227
-====================
-* Set the default DPI to 560 (user can set this how they pleased)
-* Included default VT and VoLTE flags on init script
-* Included overlay ported from other device that have VoLTE working
-* Fix the Data problem on XT1225
-
-Was advice on the thread to add this lines on XT1254 in the build.prop to better LTE signal
-I can't test this as I don't have a XT1254 if I put this on build.prop will cause bugs to XT1225
-So is necessary to do it manually by the user.
-ro.telephony.default_network=10
-telephony.lteOnCdmaDevice=1
-
-
-In the below may have forgot to describe some change. this are all most all the changes included in the build from 20151224 and before...
-===================
-December-2015
-====================
-* RR 5.5.9
-* released versions:
-
-1. 20151205
-1. 20151209
-1. 20151211
-1. 20151224
-
-* December Changes:
-* Fix Set Minimum, Default and Maximum Brightness level enabling the minimum possible brightness value
-* Included play store props and permissions for VVM 
-* keep to included VoLTE and VT configurations (not working at this moment)
-* Enable OpenGL 3.1 (before was set to 3.0)
-* Low Brightness at boot (boot logo and boot animation), using now 1/4 of max value, the device uses max Brightness possible at boot really necessary, as this generates a lot of heat and power draw.* improve led blink on and off default time (1 on 9 off)in seconds.
-* Include/change build.prop to enable features and to fix bugs reported on the thread (LTE improve the lock signal, sound/mic improves).
-* Set selinux to permissive, to prevent selinux blocking features like voLTE, Bluetooth and others. 
-Selinux can be change via kernel auditor plugin
-There is the chance that the ROM will force set selinux to enforcing, so if have problems or bugs check that and try to change to permissive.
-* "Dark mode" enable the lowest brightness level supported. I really like this feature, long time wanna to implemented...
-* Add necessary support to VVM to work, (Verizon only) Experimental XT1254 user please report.
-* keep porting VoLTE from Verizon ROM, if it didn't before, it must work now!, (Verizon only) Experimental XT1254 user please report.
-* Bluetooth updates. I don't have Bluetooth devices that don't work, but user's report that some device don't so I change a few things, User that had Bluetooth bugs please report...
-* MMS improves, included a build.prop tag to solve MMS/data problem, I never use MMS, User that had MMS bugs please report...
-* Enable dex-preoptimization to speed up first boot sequence, really fast boot after install now!
-* Included cid 0x0 for verizon XT1254.
-* Improved auto Brightness
-* The new recommended gaps is Slim GApps tested fully working(open gapps is not more working on RR)
-* resolve some general bugs of the device
-
-===================
-November-2015
-====================
-* RR 5.5.9
-* released versions:
-
-1. 20151127
-1. 20151129
-
-* RR 5.5.8 
-* released versions:
-
-1. 20151105
-1. 20151111
-1. 20151120
-
-* November changes:
-* Included the platform review made by CM developers
-* Add support for XT1254 and XT1250 check CM12.1 op in case of problem.
-* Add experimental support for VoLTE and VT (Mobile network/Enhanced 4G LTE Mode) 1* this will only work if the carrier provides the features, 2* this is experimental and may be depending on other features that I have not fully ported.
-So VoLTE may not work but in the future will. Users please report.
-* Included some missing audio files
-* Update media codecs and audio files
-* Included some missing system/vendor files from Moto stock ROM to better support all the functions of the device.
-* Add Motorola apps play store props and permissions (the user now can install almost all moto app from paly)
-* update Camera Wrapper
-* Add Notification Led
-* Add apn settings for cdma variants
-* ROM zip is now under 225MB
-* Remove moto/audiomonitor/ (This package only works if Moto voice work, but we dont have Moto voice working) 
-The package have over 150MB, and it doesn't change it time i make a new ROM, so i made a separated zip contain it, if Moto voice some day work will be necessary to use this package, if it never get supported to custom ROM is never need to download this package.
-Click here to Download the audio monitor pack.
-* Enable apn settings for cdma variants
-* Change the default wallpaper, (include on the 2# post my personal wallpaper folder, it contains the old one in case some one need that + many other RR related and not related normal wallpapers) the new wallpaper in the attachments in case any one wanna to use on other's launcher.
-* Add Notification Led (ported from NX)
-* Update Camera Wrapper (in my test the camera seems to be faster to open and to save a picture after you click to take a pic(almost instant), before had a delay)
-* Improve the support for all devices (XT1225, XT1250 and XT1254 ) 
-* start to included VoLTE and VT configurations (not working at this moment)
-* Google Security update — November 2015 this update the android to the latest android 5.1.1 version.
-* Media_profiles Fix Slow motion + image video and picture quality improves … By kraatus90
-* resolve some general bugs of the device
-
-October and September I didn't keep a detailed description of my changes.
-===================
-October-2015
-====================
-* RR 5.5.6
-* released versions:
-
-1. 20151004
-1. 20151008
-
-* included all the RR 5.5.7 changes
-* released versions:
-
-1. 20151012
-
-* RR 5.5.8
-* released versions on:
-
-1. 20151021
-1. 20151027
-1. 20151030
-
-* October changes:
-* Google Security update — October 2015 this update the android to the latest android 5.1.1 version.
-* All the changes made by the CM developer to include all the updates made by Motorola regards android 5.1.1 kernel and ROM. 
-* resolve some general bugs of the device
-
-===================
-September-2015
-====================
-* Started working on RR 5.1.1 included all android optimizations available
-* RR 5.5.5
-* released versions:
-
-1. 20150909
-1. 20150911
-1. 20150917
-1. 20150921
-
-* included all the RR 5.5.6 changes
-* released versions on:
-
-1. 20150926
-
-* September changes:
-* started improving the kernel
-* Fix charging only mode:
-When device turned off and charging, it did not enter the charging only mode, and so the display never shut down staying on the boot logo screen.
-* resolve some general bugs of the device
 ![logo](https://dl.dropboxusercontent.com/u/281742759/rr/27.png)
