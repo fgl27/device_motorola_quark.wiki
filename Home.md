@@ -9,12 +9,12 @@ Welcome to the device_motorola_quark wiki!
 
 # XDA Thread
 * [Lollipop](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
-* [Marshmallow](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
+* [Marshmallow](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232)
 
 # Download:
 
-* [Marshmallow](https://www.androidfilehost.com/?w=files&flid=44842)
 * [Lollipop](https://www.androidfilehost.com/?w=files&flid=44839)
+* [Marshmallow](https://www.androidfilehost.com/?w=files&flid=44842)
 
 #  Changelog
 
