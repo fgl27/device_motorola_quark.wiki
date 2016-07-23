@@ -4,7 +4,8 @@ Welcome to the device_motorola_quark wiki!
 
 ![logo](https://dl.dropboxusercontent.com/u/281742759/rr/1.jpg)
 
-  [Source Code](https://github.com/bhb27/android_device_motorola_quark)
+* [Device Source](https://github.com/bhb27/device_motorola_quark)
+* [Source code](https://github.com/ResurrectionRemix)
 
 [XDA - Lollipop](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
 [XDA - Marshmallow](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
