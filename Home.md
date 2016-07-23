@@ -8,8 +8,8 @@ Welcome to the device_motorola_quark wiki!
 * [Resurrection Remix Source code](https://github.com/ResurrectionRemix)
 
 # XDA Thread
-[Lollipop](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
-[Marshmallow](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
+* [Lollipop](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
+* [Marshmallow](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
 
 # Download:
 
