@@ -25,7 +25,6 @@ Jul-27-2016
 * Included the update CM-13.0 Kernel it is base on Moto 6.0.1 kernel source
 * Included all the CM-13.0 update that included all the changes to support new kernel (lates Moto libs frameworks etc).
 * Included a update version of Wake gestures
-(https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
 * Included the latest CM13.0 and RR Marshmallow changes and Bugs Fix's
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page272#post67927629)
 
