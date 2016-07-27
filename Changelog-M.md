@@ -27,7 +27,7 @@ Jul-27-2016
 * Included a update version of Wake gestures
 (https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
 * Included the latest CM13.0 and RR Marshmallow changes and Bugs Fix's
-* [XDA Post]()
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page272#post67927629)
 
 ===================
 Jul-20-2016
