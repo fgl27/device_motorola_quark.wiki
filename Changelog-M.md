@@ -28,7 +28,7 @@ Ago-05-2016
 * Included all the changes of [ResurrectionRemix - v5.7.2]
 (https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
 * Included the latest Marshmallow android version + CM13.0 and RR Marshmallow changes and Bugs Fix's
-* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page229#post67442014)
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page284#post68059063)
 
 ===================
 Jul-27-2016
