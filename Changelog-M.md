@@ -19,6 +19,18 @@ Marshmallow Quark RR changelog
 ===================
 
 ===================
+Ago-05-2016
+====================
+* Included the latest Version of BHB27 Kernel Adiutor 0.9.9.4.+16
+* Included Turbo toast app Mod to ResurrectionRemix (this doesnot need run as Root as long the ROM uses a version of my kernel, BHB27-Kernel or CM-13.0 Mod by BHB27)
+*  Fix auto brightness lower values was too low
+* Set sync_threshold as per stock 1728Mhz
+* Included all the changes of [ResurrectionRemix - v5.7.2]
+(https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
+* Included the latest Marshmallow android version + CM13.0 and RR Marshmallow changes and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page229#post67442014)
+
+===================
 Jul-27-2016
 ====================
 * Included the latest Version of BHB27 Kernel Adiutor 0.9.9.4.+15
