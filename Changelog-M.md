@@ -26,7 +26,6 @@ Ago-11-2016
 (https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
 * Optimized PNG of build apps (improves app load and the ROM is 5% small)
 * Included missing stock libs
-(https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
 * Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page289#post68140608)
 
