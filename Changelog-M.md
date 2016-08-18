@@ -19,6 +19,14 @@ Marshmallow Quark RR changelog
 ===================
 
 ===================
+Ago-18-2016
+====================
+* Included the latest Version of BHB27 Kernel Adiutor 0.9.9.4.+19
+* Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page295#post68248394)
+
+
+===================
 Ago-11-2016
 ====================
 * Included the latest Version of BHB27 Kernel Adiutor 0.9.9.4.+17
