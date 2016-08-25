@@ -19,6 +19,14 @@ Marshmallow Quark RR changelog
 ===================
 
 ===================
+Ago-25-2016
+====================
+* Included the latest Version of BHB27 Kernel Adiutor 0.9.9.4.+20
+* Enable Proximity Check On Wake
+* Disable auto power mode
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page295#post68248394)
+
+===================
 Ago-18-2016
 ====================
 * Included the latest Version of BHB27 Kernel Adiutor 0.9.9.4.+19
