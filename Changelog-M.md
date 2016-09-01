@@ -21,7 +21,7 @@ Marshmallow Quark RR changelog
 ===================
 Sep-1-2016
 ====================
-* Not including some app all are unneeded, Calendar doesn't work (Galaxy4, HoloSpiralWallpaper, MagicSmokeWallpapers, NoiseField, PhaseBeam, PhotoTable, PhotoPhase, Calendar, BasicDreams) If any one need some of this let me know on the thread.
+* Not including some app all are unneeded, Calendar doesn't work the rest is wallpaper related (Galaxy4, HoloSpiralWallpaper, MagicSmokeWallpapers, NoiseField, PhaseBeam, PhotoTable, PhotoPhase, Calendar, BasicDreams) If any one need some of this let me know on the thread.
 * Replace AOSP Contacts app by Google one, the AOSP is not as good as Google and some time can cause problem...
 * General performance improves of apps.
 * Enable one more layer of compression to the ROM .zip making it around 270MB (this add 20 to 25 seconds to the install process of the ROM .zip not a big deal, the storage gods prefer smaller files :) )
