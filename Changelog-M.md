@@ -26,7 +26,7 @@ Sep-1-2016
 * General performance improves of apps.
 * Enable one more layer of compression to the ROM .zip making it around 270MB (this add 20 to 25 seconds to the install process of the ROM .zip not a big deal, the storage gods prefer smaller files :) )
 * Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
-* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page308#post68478183
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page308#post68478183)
 
 ===================
 Ago-25-2016
