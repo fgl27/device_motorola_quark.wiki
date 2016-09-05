@@ -19,6 +19,19 @@ Marshmallow Quark RR changelog
 ===================
 
 ===================
+Sep-5-2016
+====================
+* Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+21](https://github.com/bhb27/KA27/wiki/Changelog)
+* Fix Wake Gesture, it individual option can now works without S2W be enable. Thanks for flar2 for point the difference between N6 and Maxx
+* Update Google contacts to the latest version (Test with gapps open.pico from June yes June no problem if users have problem try a old version of open, open is know for pushing experimental gapps to the latest version)
+* Re add Calendar.apk
+* Add missing Libs.
+* Update VZW dependency app and frameworks.
+* Add all VZW dependency (app, libs and frameworks) from Nexus 6 (this may not bring any change but I wanna leave they in the ROM, as this is the better option for AOSP VZW files that we have, as CM ROM is a AOSP ROM this may bring good results, VZW user report any changes...)
+* Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page313#post68546654)
+
+===================
 Sep-1-2016
 ====================
 * Not including some app all are unneeded, Calendar doesn't work the rest is wallpaper related (Galaxy4, HoloSpiralWallpaper, MagicSmokeWallpapers, NoiseField, PhaseBeam, PhotoTable, PhotoPhase, Calendar, BasicDreams) If any one need some of this let me know on the thread.
