@@ -19,6 +19,19 @@ Marshmallow Quark RR changelog
 ===================
 
 ===================
+Sep-12-2016
+====================
+* Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+22](https://github.com/bhb27/KA27/wiki/Changelog)
+* Update VZW dependency (app, libs and frameworks) from Nexus 6 latest Stock.
+* Disable RR update app and Status app unused on my build
+* Add "clean_devices" script - It cleans off VZW config/app/etc of none VZW devices (A lot was add and is not need to XT1225/XT1250 user or none Verizon users)
+* Init.build.prop Update fingerprint and VZW VoLTE related, Add more logs flags to better understand way VoLTE is not working
+* Enable Hotspot 2.0/Passpoint
+* General improves
+* Included the latest android version, + latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page324#post68657459)
+
+===================
 Sep-5-2016
 ====================
 * Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+21](https://github.com/bhb27/KA27/wiki/Changelog)
