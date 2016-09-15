@@ -19,6 +19,15 @@ Marshmallow Quark RR changelog
 ===================
 
 ===================
+Sep-15-2016
+====================
+* Kernel Linux update 3.10.103 + security patches
+* Reset some VoLTE related flags
+* General improves
+* Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page330#post68700887)
+
+===================
 Sep-12-2016
 ====================
 * Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+22](https://github.com/bhb27/KA27/wiki/Changelog)
