@@ -18,6 +18,17 @@ some are:
 Marshmallow Quark RR changelog
 ===================
 
+Sep-22-2016
+====================
+* Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+24](https://github.com/bhb27/KA27/wiki/Changelog)
+* Included all the changes of [ResurrectionRemix - v5.7.4]
+(https://github.com/ResurrectionRemix/android_vendor_resurrection/blob/marshmallow/CHANGELOG.mkdn)
+* Fix reported bugs of XT1254 (those I can test of course)
+* General init improves
+* Up turbo toast to the latest version.
+* Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page339#post68813567)
+
 ===================
 Sep-15-2016
 ====================
