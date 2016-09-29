@@ -18,6 +18,17 @@ some are:
 Marshmallow Quark RR changelog
 ===================
 
+====================
+Sep-29-2016
+====================
+* Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+25](https://github.com/bhb27/KA27/wiki/Changelog)
+* Update Audio files to included extra VoLTE and BLUETOOTH values
+* Update VZW overlays
+* General updates and improves
+* Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page345#post68913400)
+
+====================
 Sep-22-2016
 ====================
 * Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+24](https://github.com/bhb27/KA27/wiki/Changelog)
