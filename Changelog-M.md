@@ -17,6 +17,17 @@ some are:
 ===================
 Marshmallow Quark RR changelog
 ===================
+* [Official iSu integration and released](https://www.androidfilehost.com/?w=files&flid=120360)
+
+====================
+Oct-06-2016
+====================
+* Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+27](https://github.com/bhb27/KA27/wiki/Changelog)
+* Fix safetynet verification of course without ROOT
+* [Official iSu integration and released](https://www.androidfilehost.com/?w=files&flid=120360)
+* General Improves.
+* Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page350#post69008260)
 
 ====================
 Sep-29-2016
