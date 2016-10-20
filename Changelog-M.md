@@ -17,11 +17,26 @@ some are:
 ===================
 Marshmallow Quark RR changelog
 ===================
-* [Official iSu integration and released](https://www.androidfilehost.com/?w=files&flid=120360)
+
+====================
+Oct-20-2016
+====================
+* Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+29](https://github.com/bhb27/KA27/wiki/Changelog)
+* Included the latest Version of iSu [iSu 1.3](https://github.com/bhb27/isu/wiki/Changelog)
+* Improve the support for deactivate SU, to better support none ROOT apps.
+* Included CM_Action Fix to Wave gesture that fix proximity sensor random freeze
+* Update Power profiles, add correct battery status for Radio, Wifi, camera, video and audio playback (lets see if this helps with the wrong battery consumption display to some system status)
+* Enable Audio compress offload features (Reduce CPU load in audio playback)
+* Add Flac support to Audio compress offload
+* Enable Audio Gain control (Kernel Adiutor Sound)
+* Enable bootanimation optimization (Reduce CPU load to display bootanimation)
+* Included the latest android version + latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page366#post69224608)
 
 ====================
 Oct-06-2016
 ====================
+* [Official iSu integration and released](https://www.androidfilehost.com/?w=files&flid=120360)
 * Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+27](https://github.com/bhb27/KA27/wiki/Changelog)
 * Fix safetynet verification of course without ROOT
 * [Official iSu integration and released](https://www.androidfilehost.com/?w=files&flid=120360)
