@@ -19,6 +19,15 @@ Marshmallow Quark RR changelog
 ===================
 
 ====================
+Oct-25-2016
+====================
+* Linux update 3.10.104
+* Add latest Kernel Security patch
+* Fix camera start problem when Temporal Noise Reduction is enable in Moto camera hidden settings 
+* Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page373#post69303228)
+
+====================
 Oct-20-2016
 ====================
 * Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+29](https://github.com/bhb27/KA27/wiki/Changelog)
