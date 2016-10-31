@@ -2,6 +2,7 @@
 
 ====================
 [CrDroid Android For Quark XDA thread](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/post69395361#post69395361)
+====================
 
 ====================
 Oct-31-2016
