@@ -19,6 +19,14 @@ Marshmallow Quark RR changelog
 ===================
 
 ====================
+Nov-03-2016
+====================
+* Linux update 3.10.104
+* Included latest version of TurboToast, iSu and Kernel adiutor
+* Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page387#post69444243)
+
+====================
 Oct-25-2016
 ====================
 * Linux update 3.10.104
