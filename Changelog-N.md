@@ -14,7 +14,7 @@ Nov-03-2016
 * Enable Under and Over clock GPU and CPU (Over disable by default)
 * Add kernel optimizations.
 * General Kernel improves
-* Included the latest CM-14.1 and crandroid latest bugs fix and improves
+* Included the latest CM-14.1 and crandroid bugs fix and improves
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page22#post69444288)
 
 ====================
