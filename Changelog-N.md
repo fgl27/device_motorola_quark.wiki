@@ -5,6 +5,19 @@
 ====================
 
 ====================
+Nov-03-2016
+====================
+* First Release of android 7.1 Nougat for Quark
+* Implemented some parts of selinux (theoretically is possible to run with selinux on without much problem)
+* Update TurboToast, iSu and Kernel adiutor to better work with Nougat
+* SliN kernel V 1.1
+* Enable Under and Over clock GPU and CPU (Over disable by default)
+* Add kernel optimizations.
+* General Kernel improves
+* Included the latest CM-14.1 and crandroid latest bugs fix and improves
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page22#post69444288)
+
+====================
 Oct-31-2016
 ====================
 * First Release of android 7 Nougat for Quark
