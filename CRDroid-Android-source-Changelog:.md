@@ -23,6 +23,7 @@ Kernel_quark/
 ***
 
 **CRDroid Android changes of 11-14-2016:**
+
 frameworks/base/
 * ea3a60f SettingsProvider: allow ambient display/doze mode to be overlayed
 
