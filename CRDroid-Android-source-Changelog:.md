@@ -6,7 +6,7 @@ CRDroid Android source and Quark Changelog:
 *11-14-2016
 
 
-    * Device specific Changes of 11-14-2016 Start:
+    * Device specific Changes of 11-14-2016 Start
 
 * Kernel_quark/
 * 3a17348 qcacld-2.0: Remove wlan firmware and driver debug logging as per Moto stock driver Signed-off-by: Felipe Leon <fglfgl27@gmail.com>
