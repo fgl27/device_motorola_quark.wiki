@@ -9,7 +9,7 @@ CRDroid Android source and Quark Changelog:
 
 #Device specific Changes of 11-14-2016 Start:
 
-** Kernel_quark/**
+**Kernel_quark/**
 
 ***
 
