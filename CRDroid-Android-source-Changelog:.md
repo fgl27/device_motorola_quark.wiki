@@ -3,8 +3,8 @@
 CRDroid Android source and Quark Changelog:
 ============================================================
 
-====================
-11-14-2016
+*11-14-2016
+
 
     * Device specific Changes of 11-14-2016 Start:
 
