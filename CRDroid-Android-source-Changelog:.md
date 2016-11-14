@@ -7,7 +7,7 @@ CRDroid Android source and Quark Changelog:
 11-14-2016
 ====================
 
-    * Device specific Changes of 11-14-2016 Start:
+* Device specific Changes of 11-14-2016 Start:
 
 * Kernel_quark/
 * 3a17348 qcacld-2.0: Remove wlan firmware and driver debug logging as per Moto stock driver Signed-off-by: Felipe Leon <fglfgl27@gmail.com>
@@ -18,9 +18,9 @@ CRDroid Android source and Quark Changelog:
 * d66bcd7 power:qpnp-charger: extended charge time from 30s to 100s when battery status is near to full
 * 8991826 mmc: do not build tests
 
-    * Device specific Changes of 11-14-2016 End
+* Device specific Changes of 11-14-2016 End
 
-    * CRDroid Android changes of 11-14-2016:
+* CRDroid Android changes of 11-14-2016:
 
 * frameworks/base/
 * ea3a60f SettingsProvider: allow ambient display/doze mode to be overlayed
@@ -47,4 +47,4 @@ CRDroid Android source and Quark Changelog:
 * afd750c crdroid: Correct links to lg g2 and lg g3
 * 1ec71b6 crdroid: Add README with links
 
-    * CRDroid Android changes of 11-14-2016 END
+* CRDroid Android changes of 11-14-2016 END
