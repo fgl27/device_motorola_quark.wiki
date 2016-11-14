@@ -8,6 +8,7 @@ CRDroid Android source and Quark Changelog:
 ====================
 
 **Device specific Changes of 11-14-2016 Start:**
+
 Kernel_quark/
 * 3a17348 qcacld-2.0: Remove wlan firmware and driver debug logging as per Moto stock driver Signed-off-by: Felipe Leon <fglfgl27@gmail.com>
 * 8805680 wcnss: Avoid user buffer overloading for write cal data compare size of allocated cal data buffer from heap and count bytes provided to write by user to avoid heap overflow for write cal data.
