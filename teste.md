@@ -1,6 +1,6 @@
 
 ============================================================
-  CRDroid Android source and Quark Changelog:
+CRDroid Android source and Quark Changelog:
 ============================================================
 
 ====================
@@ -10,6 +10,11 @@
 **Device specific Changes of 11-14-2016 Start:**
 
 Kernel_quark/
+3a17348 qcacld-2.0: Remove wlan firmware and driver debug logging as per Moto stock driver Signed-off-by: Felipe Leon <fglfgl27@gmail.com>
+8805680 wcnss: Avoid user buffer overloading for write cal data compare size of allocated cal data buffer from heap and count bytes provided to write by user to avoid heap overflow for write cal data.
+831cdc9 wlan: fix buffer overflow in linkspeed ioctl In linkspeed ioctl handler, mac address array is allocated a size of MAC_ADDRESS_STR_LEN, which is 18 bytes taking account of null terminator '\0'. But in code, a null terminator is being manually added at index MAC_ADDRESS_STR_LEN. This would overflow the buffer and hence null terminator should be added at MAC_ADDRESS_STR_LEN -1.
+f46cfeb qcacld-2.0: Resolve buffer overflow issue while processing GET_CFG IOCTL There is a possibility of buffer overflow while processing GET_CFG IOCTL to retrieve ini parameters from a global array, because of invalid if condition. Resolve buffer overflow issue by correcting if condition.
+61494e4 Defconfig dis Metallica finger print sensor device doesnot have the hard
 
 **Device specific Changes of 11-14-2016 End**
 
@@ -53,6 +58,31 @@ afd750c crdroid: Correct links to lg g2 and lg g3
 **Device specific Changes of 11-13-2016 Start:**
 
 Kernel_quark/
+d66bcd7 power:qpnp-charger: extended charge time from 30s to 100s when battery status is near to full
+8991826 mmc: do not build tests
+970f015 ARM: dts: msm: disable support of 50MHz for i2c for apq8084
+74b4d25 ARM: dts: msm: Disable U1U2 low power mode on 8084
+88d81b3 ext4: fix potential use after free in __ext4_journal_stop
+72b7e90 block: fix use-after-free in sys_ioprio_get()
+98f27c0 perf: Fix race in swevent hash
+bf51681 cpufreq: stats: Don't update cpufreq_stats_table if it's NULL
+a9d7f65 cpufreq: stats: Print error messages if table initialization fails
+13d366e timer: make deferrable cpu unbound timers really not bound to a cpu
+363885e proc: stat: fix idle time jump
+4c527fe Revert "Revert "nohz: Fix idle ticks in cpu summary line of /proc/stat""
+9504b7c tick: don't update idle time if cpu offline
+3b8935e ipv6: addrconf: validate new MTU before applying it
+57d0ec3 net: tcp: Scale the TCP backlog queue to absorb packet bursts
+e0e797b ipv4: Don't do expensive useless work during inetdev destroy.
+4cee4eb msm: perf: fix potential memory errors
+f6bf7ff sdcardfs: Added top to sdcardfs_inode_info
+f9c482c sdcardfs: Fix locking
+a43aadf sdcardfs: Check for other cases on path lookup
+e39a718 sdcardfs: override umask on mkdir and create
+78d8f1d sdcardfs: fix external storage exporting incorrect uid
+815973e sdcardfs: Flag files as non-mappable
+b9b2020 sdcardfs: Remove stale dentries when reusing an inode.
+e76b52e mm-video: venc: Correct a typo in variable name depeds on below fix in media https://github.com/bhb27/android_hardware_qcom_media/commit/d2c1e24b65f0b53e4714d1ff7c3a6c692fcbe6d5
 
 **Device specific Changes of 11-13-2016 End**
 
