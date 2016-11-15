@@ -1,4 +1,4 @@
-[This Changelog was generated automatically Click here to see how](https://github.com/bhb27/scripts/blob/master/etc/changelog.sh)
+###[This Changelog was generated automatically Click here to see how](https://github.com/bhb27/scripts/blob/master/etc/changelog.sh)
 
 CRDroid Android Nougat source and Quark Changelog:
 ============================================================
