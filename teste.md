@@ -1,6 +1,6 @@
 [This Changelog was generated automatically Click here to see how](https://github.com/bhb27/scripts/blob/master/etc/changelog.sh)
 
-CRDroid Android source and Quark Changelog:
+CRDroid Android Nougat source and Quark Changelog:
 ============================================================
 
 11-14-2016
@@ -19,7 +19,7 @@ CRDroid Android source and Quark Changelog:
 
 ***
 
-####CRDroid Android source changes of 11-14-2016:
+####CRDroid Android Nougat source changes of 11-14-2016:
 
 ####frameworks/base/
 * ea3a60f SettingsProvider: allow ambient display/doze mode to be overlayed
@@ -46,7 +46,7 @@ CRDroid Android source and Quark Changelog:
 * afd750c crdroid: Correct links to lg g2 and lg g3
 * 1ec71b6 crdroid: Add README with links
 
-####CRDroid Android source changes of 11-14-2016 End
+####CRDroid Android Nougat source changes of 11-14-2016 End
 
 11-13-2016
 ====================
@@ -84,7 +84,7 @@ CRDroid Android source and Quark Changelog:
 
 ***
 
-####CRDroid Android source changes of 11-13-2016:
+####CRDroid Android Nougat source changes of 11-13-2016:
 
 ####build/
 * 092821f Merge branch 'cm-14.1' of https://github.com/CyanogenMod/android_build into 7.1
@@ -148,4 +148,4 @@ CRDroid Android source and Quark Changelog:
 * afa401d crdroid v1.2
 * a44d74e Doze: add doze overlays
 
-####CRDroid Android source changes of 11-13-2016 End
+####CRDroid Android Nougat source changes of 11-13-2016 End
