@@ -4,20 +4,20 @@ CRDroid Android source and Quark Changelog:
 11-14-2016
 ====================
 
-**Device specific Changes of 11-14-2016 Start:**
+####Device specific Changes of 11-14-2016 Start:
 
-####Kernel_Quark
+####Kernel/Quark/
 * 3a17348 qcacld-2.0: Remove wlan firmware and driver debug logging as per Moto stock driver Signed-off-by: Felipe Leon <fglfgl27@gmail.com>
 * 8805680 wcnss: Avoid user buffer overloading for write cal data compare size of allocated cal data buffer from heap and count bytes provided to write by user to avoid heap overflow for write cal data.
 * 831cdc9 wlan: fix buffer overflow in linkspeed ioctl In linkspeed ioctl handler, mac address array is allocated a size of MAC_ADDRESS_STR_LEN, which is 18 bytes taking account of null terminator '\0'. But in code, a null terminator is being manually added at index MAC_ADDRESS_STR_LEN. This would overflow the buffer and hence null terminator should be added at MAC_ADDRESS_STR_LEN -1.
 * f46cfeb qcacld-2.0: Resolve buffer overflow issue while processing GET_CFG IOCTL There is a possibility of buffer overflow while processing GET_CFG IOCTL to retrieve ini parameters from a global array, because of invalid if condition. Resolve buffer overflow issue by correcting if condition.
 * 61494e4 Defconfig dis Metallica finger print sensor device doesnot have the hard
 
-**Device specific Changes of 11-14-2016 End**
+####Device specific Changes of 11-14-2016 End
 
 ***
 
-**CRDroid Android source changes of 11-14-2016:**
+####CRDroid Android source changes of 11-14-2016:
 
 ####frameworks/base/
 * ea3a60f SettingsProvider: allow ambient display/doze mode to be overlayed
@@ -44,14 +44,14 @@ CRDroid Android source and Quark Changelog:
 * afd750c crdroid: Correct links to lg g2 and lg g3
 * 1ec71b6 crdroid: Add README with links
 
-**CRDroid Android source changes of 11-14-2016 End**
+####CRDroid Android source changes of 11-14-2016 End
 
 11-13-2016
 ====================
 
-**Device specific Changes of 11-13-2016 Start:**
+####Device specific Changes of 11-13-2016 Start:
 
-####Kernel_Quark
+####Kernel/Quark/
 * d66bcd7 power:qpnp-charger: extended charge time from 30s to 100s when battery status is near to full
 * 8991826 mmc: do not build tests
 * 970f015 ARM: dts: msm: disable support of 50MHz for i2c for apq8084
@@ -78,11 +78,11 @@ CRDroid Android source and Quark Changelog:
 * b9b2020 sdcardfs: Remove stale dentries when reusing an inode.
 * e76b52e mm-video: venc: Correct a typo in variable name depeds on below fix in media https://github.com/bhb27/android_hardware_qcom_media/commit/d2c1e24b65f0b53e4714d1ff7c3a6c692fcbe6d5
 
-**Device specific Changes of 11-13-2016 End**
+####Device specific Changes of 11-13-2016 End
 
 ***
 
-**CRDroid Android source changes of 11-13-2016:**
+####CRDroid Android source changes of 11-13-2016:
 
 ####build/
 * 092821f Merge branch 'cm-14.1' of https://github.com/CyanogenMod/android_build into 7.1
@@ -146,4 +146,4 @@ CRDroid Android source and Quark Changelog:
 * afa401d crdroid v1.2
 * a44d74e Doze: add doze overlays
 
-**CRDroid Android source changes of 11-13-2016 End**
+####CRDroid Android source changes of 11-13-2016 End
