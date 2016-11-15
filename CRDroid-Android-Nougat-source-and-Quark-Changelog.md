@@ -8217,4 +8217,4 @@ CRDroid Android Nougat source and Quark Changelog:
 
 ####CRDroid Android Nougat source changes of 09-01-2016 End.
 
-###[This Changelog was generated automatically Click here to see how](https://github.com/bhb27/scripts
+###[This Changelog was generated automatically Click here to see how](https://github.com/bhb27/scripts/blob/master/etc/changelog.sh)
