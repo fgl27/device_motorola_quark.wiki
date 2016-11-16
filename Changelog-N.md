@@ -7,6 +7,18 @@
 ====================
 Nov-07-2016
 ====================
+* This Changelog from know will contain only warning and very important changes all the changes will be in the New changelog that I'm making [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* Update In ROM changelog (settings > about phone > About crDroid > Changelog) make it have last 10 days of changes and add latest device specific changes
+* Update a lot of build libs, media, display, radio, camera etc
+* Update init multi device support to prevent wrong device model configuration
+* Build the ROM with Snapdragon LLVM optimized Compiler for Krait cores
+* Kernel V 1.3 a lot of fixes and optimizations for Krait cores
+* Latest android version, latest crDroid and CM bugs fix and improves + kernel individual changes in  [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page78#post69653231)
+
+====================
+Nov-07-2016
+====================
 * Update media profiles for N
 * Update encryption libs for N (untested report on the thread if now is good)
 * Included the latest Version of BHB27 [Kernel Adiutor 0.9.9.4.+31](https://github.com/bhb27/KA27/wiki/Changelog)
