@@ -5,7 +5,7 @@
 ====================
 
 ====================
-Nov-07-2016
+Nov-16-2016
 ====================
 * This Changelog from know will contain only warning and very important changes all the changes will be in the New changelog that I'm making [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
 * Update In ROM changelog (settings > about phone > About crDroid > Changelog) make it have last 10 days of changes and add latest device specific changes
