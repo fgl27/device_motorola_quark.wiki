@@ -13,6 +13,7 @@ Nov-16-2016
 * Update init multi device support to prevent wrong device model configuration
 * Build the ROM with Snapdragon LLVM optimized Compiler for Krait cores
 * Kernel V 1.3 a lot of fixes and optimizations for Krait cores
+* Disable special Audio compress offload features
 * Latest android version, latest crDroid and CM bugs fix and improves + kernel individual changes in  [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page78#post69653231)
 
