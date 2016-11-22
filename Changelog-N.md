@@ -9,6 +9,18 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 ====================
+Nov-22-2016
+====================
+* Kernel Update F2FS add native kernel support for extFat
+* Add f2fs support for cache
+* Update display related and tethering libs
+* Ambient Display is now in crDroid setting display
+* Gestures Add Warning in Ambient display title when it is disabled, prevent misuse and wrong bug reports of the featuring
+* Complete list of updates and bugs fix check below Source changelog
+* Latest android version, latest crDroid and CM bugs fix and improves + kernel individual changes in  [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page97#post69743042)
+
+====================
 Nov-16-2016
 ====================
 * This Changelog now will contain only warning and very important changes all the changes will be in the New changelog that I'm making [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
