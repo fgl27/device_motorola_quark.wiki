@@ -9,6 +9,16 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 ====================
+Nov-28-2016
+====================
+* Fix Hardware keys not be disable when enable Nav bar, add extra configs in Buttons for hardware keys related and others
+* A lot of things was fix in this build, one that I notice is sound during cast is know OK.
+* There is a few new featuring also
+* Complete list of updates and bugs fix check below Source changelog
+* Latest crDroid and CM bugs fix and improves + kernel individual changes in  [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page112#post69835409)
+
+====================
 Nov-22-2016
 ====================
 * Kernel Update F2FS add native kernel support for extFat
