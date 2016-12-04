@@ -11,7 +11,7 @@ Device specific changelog and resume:
 ====================
 Dec-01-2016
 ====================
-* Fix camera related bug, WhatsApp glitches, Fix camera FC taking HDR pics, FIx camera FX running with Selinux set to enforcing.
+* Fix camera related bug, WhatsApp glitches, Fix camera FC taking HDR pics, Fix camera FC running with Selinux set to enforcing.
 * Complete list of updates and bugs fix check below Source changelog
 * Latest crDroid and CM bugs fix and improves + kernel individual changes in  [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/post69882844)
