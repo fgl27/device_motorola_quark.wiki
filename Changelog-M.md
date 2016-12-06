@@ -19,6 +19,13 @@ Marshmallow Quark RR changelog
 ===================
 
 ====================
+Dec-06-2016
+====================
+* General Bug fix and improves, update blobs from latest Moto stock ROM
+* Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's check those in [Resurrection Remix OS - Marshmallow source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_M.md)
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page396#post69742798)
+
+====================
 Nov-22-2016
 ====================
 * Gestures Add Warning in Ambient display title when it is disabled, prevent misuse and wrong bug reports of the featuring
@@ -30,7 +37,7 @@ Nov-22-2016
 * Included latest version of TurboToast, iSu and Kernel adiutor
 * General updates check [Resurrection Remix OS - Marshmallow source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_M.md)
 * Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's
-* RR is not update they changelog anymore so I made one with lates 60 days source changes [Resurrection Remix OS - Marshmallow source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_M.md)
+* RR is not update they changelog anymore so I made one with latest 60 days source changes [Resurrection Remix OS - Marshmallow source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_M.md)
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page396#post69742798)
 
 ====================
