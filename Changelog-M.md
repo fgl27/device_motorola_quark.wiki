@@ -23,7 +23,7 @@ Dec-06-2016
 ====================
 * General Bug fix and improves, update blobs from latest Moto stock ROM
 * Included the latest CM13.0 and RR Marshmallow Improves and Bugs Fix's check those in [Resurrection Remix OS - Marshmallow source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_M.md)
-* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page396#post69742798)
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page403#post69959796)
 
 ====================
 Nov-22-2016
