@@ -9,6 +9,15 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+
+====================
+Dec-06-2016
+====================
+* First released of CR 7.1.1
+* Complete list of updates and bugs fix check below Source changelog
+* Latest crDroid and CM bugs fix and improves + kernel individual changes in  [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page125#post70071989)
+
 ====================
 Dec-06-2016
 ====================
