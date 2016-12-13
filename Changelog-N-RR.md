@@ -8,6 +8,16 @@ Main changelog:
 [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 ====================
 Device specific changelog and resume:
+
+====================
+Dec-04-2016(released Dec 06)
+====================
+* First released of RR 7.1.1
+* Enable latest Bluetooth requested featuring (users need to test and report)
+* Complete list of updates and bugs fix check below Source changelog
+* Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page32#post70071939)
+
 ====================
 Dec-04-2016(released Dec 06)
 ====================
