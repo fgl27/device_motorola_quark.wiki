@@ -11,6 +11,17 @@ Device specific changelog and resume:
 
 
 ====================
+Jan-01-2017
+====================
+* Fix Zoom video problem on netflix maybe others player too only test netflix
+* Improve video call in whatsapp, on the quark side will be slow to get a image but will in most cases be perfect (decoder used by the app have a problem or in the app or in the device, the same codec is used to record and play video from camera and works great so the app needs updates) To fix this 100% (have a faster video connection on the quark side) is need to disable 4k video play and that is the only option today.
+* Fix some app crash (most games and have apps)
+* General improves, fix's and optimizations.
+* Complete list of updates and bugs fix check below Source changelog
+* Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page55#post70377514)
+
+====================
 Dec-27-2016
 ====================
 * Complete list of updates and bugs fix check below Source changelog
