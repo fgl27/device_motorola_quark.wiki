@@ -11,7 +11,7 @@ Device specific changelog and resume:
 
 
 ====================
-Jan-01-2017
+Jan-03-2017
 ====================
 * Fix Zoom video problem on netflix maybe others player too only test netflix
 * Improve video call in whatsapp, on the quark side will be slow to get a image but will in most cases be perfect (decoder used by the app have a problem or in the app or in the device, the same codec is used to record and play video from camera and works great so the app needs updates) To fix this 100% (have a faster video connection on the quark side) is need to disable 4k video play and that is the only option today.
