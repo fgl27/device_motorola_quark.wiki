@@ -9,6 +9,19 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+Jan-09-2017
+====================
+* Gestures enable new featuring (Flipdown do not disturb and Pickup stop ring)
+* Gestures use proximity sensor to avoid chop-chop and Double-twist from trigger in the pocket
+* Fix some app crash
+* Fix Zoom video problem on netflix maybe others player too only test netflix
+* Improve video call in whatsapp, on the quark side will be slow to get a image but will in most cases be perfect (decoder used by the app have a problem or in the app or in the device, the same codec is used to record and play video from camera and works great so the app needs updates) To fix this 100% (have a faster video connection on the quark side) is need to disable 4k video play and that is the only option today.
+* General improves, fix's and optimizations.
+* CrDroid Has add OMS base themes search on how to use as I don't realy use it.
+* Complete list of updates and bugs fix check below Source changelog
+* Latest crDroid and CM bugs fix and improves + kernel individual changes in  [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page132#post70473892)
+
 ====================
 Dec-20-2016
 ====================
