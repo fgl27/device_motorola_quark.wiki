@@ -9,6 +9,13 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+Jan-17-2017
+====================
+* General improves, fix's and optimizations.
+* Complete list of updates and bugs fix check below Source changelog
+* Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page133#post70597452)
+
 Jan-09-2017
 ====================
 * Gestures enable new featuring (Flipdown do not disturb and Pickup stop ring)
