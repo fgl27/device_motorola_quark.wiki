@@ -9,12 +9,16 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
-Jan-22-2017
+Feb-09-2017
 ====================
+* Speaker audio mono fix
+* Fix screen splits
+* Fix all video zoom and video call app problems
+* Update to latest Motorola kernel source has be added + minor kernel improves
 * General improves, fix's and optimizations.
 * Complete list of updates and bugs fix check below Source changelog
 * Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
-* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page84#post70682746)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page106#post70951054)
 
 Jan-17-2017
 ====================
