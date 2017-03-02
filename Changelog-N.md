@@ -9,6 +9,15 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+Mar-02-2017
+====================
+* Finish fixing all N bug of RR, included casting problems.
+* Update latest changes to kernel and kernel drivers
+* Add one wifi change that improves ping, change one line one value ini WCNSS_qcom_cfg init, if the users fell that need to use the file that has be passed on XDA fell free just don't report bugs about it
+* Complete list of updates and bugs fix check below Source changelog
+* Latest CR and CM bugs fix and improves + kernel individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page143#post71255643)
+
 Feb-09-2017
 ====================
 * Speaker audio mono fix
