@@ -18,6 +18,13 @@ some are:
 Marshmallow Quark RR changelog
 ===================
 
+Mar-02-2017 (OTA)
+====================
+* Improves to kernel and kernel modules, latest Linux version and kernel bugs fixed
+Add one wifi change that improves ping, change one line one value ini WCNSS_qcom_cfg init, if the users fell that need to use the file that has be passed on XDA fell free, just don't report bugs about it
+* Speaker audio mono fix
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232/page419#post71255842)
+
 Jan-24-2017
 ====================
 * General improves, fix's and optimizations.
