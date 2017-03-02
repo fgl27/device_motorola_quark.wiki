@@ -9,6 +9,14 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+Mar-02-2017
+====================
+* Finish fixing all N bug of RR, included casting problems.
+* Update latest changes to kernel and kernel drivers
+* Add one wifi change that improves ping, change one line one value ini WCNSS_qcom_cfg init, if the users fell that need to use the file that has be passed on XDA fell free
+* Latest RR and CM/Los bugs fix and improves,for individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page125#post71255545)
+
 Feb-09-2017
 ====================
 * Speaker audio mono fix
