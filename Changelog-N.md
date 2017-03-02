@@ -11,7 +11,7 @@ Device specific changelog and resume:
 
 Mar-02-2017
 ====================
-* Update kernel and kernel drivers
+* Improves to kernel and kernel modules
 * Add one wifi change that improves ping, change one line one value ini WCNSS_qcom_cfg init, if the users fell that need to use the file that has be passed on XDA fell free just don't report bugs about it
 * Complete list of updates and bugs fix check below Source changelog
 * Latest CR and CM bugs fix and improves + kernel individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
