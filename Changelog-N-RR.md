@@ -1,6 +1,5 @@
 ![logo](https://dl.dropboxusercontent.com/u/281742759/rr/1.jpg)
 
-====================
 [Resurrection Remix Nougat For Quark XDA thread](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)
 ====================
 Main changelog:
