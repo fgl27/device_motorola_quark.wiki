@@ -50,7 +50,6 @@ Jan-09-2017
 * Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 * [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page63#post70473906)
 
-====================
 Jan-03-2017
 ====================
 * Fix Zoom video problem on netflix maybe others player too only test netflix
@@ -61,14 +60,12 @@ Jan-03-2017
 * Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 * [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page55#post70377514)
 
-====================
 Dec-27-2016
 ====================
 * Complete list of updates and bugs fix check below Source changelog
 * Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page49#post70278444)
 
-====================
 Dec-20-2016
 ====================
 * Fix audio in video call and audio call on user app use the loud speaker or have the option to enable it
@@ -77,7 +74,6 @@ Dec-20-2016
 * Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page41#post70180596)
 
-====================
 Dec-13-2016
 ====================
 * First released of RR 7.1.1
@@ -86,19 +82,15 @@ Dec-13-2016
 * Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page32#post70071939)
 
-====================
 Dec-04-2016(released Dec 06)
 ====================
 * Complete list of updates and bugs fix check below Source changelog
 * Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/post69960320)
 
-====================
 Dec-01-2016
 ====================
 * First released of Resurrection Remix Nougat for quark
 * Complete list of updates and bugs fix check below Source changelog
 * Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)
-
-##teste
