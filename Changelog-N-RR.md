@@ -1,4 +1,4 @@
-![logo](https://dl.dropboxusercontent.com/u/281742759/rr/1.jpg)
+![logo](https://raw.githubusercontent.com/bhb27/scripts/master/etc/images/1%20(1).jpg)
 
 [Resurrection Remix Nougat For Quark XDA thread](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)
 ====================
