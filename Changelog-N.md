@@ -8,6 +8,14 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+April-16-2017
+====================
+* Android 7.1.2 released
+* The source decide to go back to CM-SU f you prefer another SU just google or xda search for you choice.
+* Complete list of updates and bugs fix check below Source changelog
+* Latest CR and CM bugs fix and improves + kernel individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page147#post71904738)
+
 April-12-2017
 ====================
 * Most Custom source have move to use Magisk SU, it works just fine after a dirty flash, but to safety net pass is need to clean install the ROM
