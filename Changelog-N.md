@@ -8,6 +8,13 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+April-22-2017
+====================
+* Fix all device specific bugs reported
+* Complete list of updates and bugs fix check below Source changelog
+* Latest CR and CM bugs fix and improves + kernel individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page148#post71980019)
+
 April-16-2017
 ====================
 * Android 7.1.2 released
