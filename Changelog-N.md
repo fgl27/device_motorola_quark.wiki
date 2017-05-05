@@ -8,6 +8,13 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+May-05-2017
+====================
+* There is a long list of change on the bellow changelog, some may need to be refine, so described any problem with logs description etc after a clean install that the problem has happened.
+* Complete list of updates and bugs fix check below Source changelog
+* Latest CR and CM bugs fix and improves + kernel individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/post72174332)
+
 April-22-2017
 ====================
 * Fix all device specific bugs reported
