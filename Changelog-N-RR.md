@@ -13,7 +13,7 @@ May-18-2017
 * Add a new Notification Led support, this will honer the blink option selected and will blink on any device (at least is what I expect, works fine here) has the same set backs as previously, led will stop blink when device is at sleep, after removing a notification when led is blinking the led may stay on for a few seconds.
 * Use CM-SU as Stock SU (users that wanna can flash magisk, find the zip on magisk thread or any older ROM zip) magisk may cause some conflicts that I'm still debugging and can make some random bugs.
 * For complete changelog list check source changelog below
-* Latest RR and CM/Los bugs fix and improves,for individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* Latest RR and CM/Los bugs fix and improves and all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 * [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/post72345258#post72345258)
 
 May-13-2017
