@@ -8,6 +8,13 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+May-28-2017
+====================
+* Update Substratum app via play or apkmirror the one in the ROM is crashing.
+* For complete changelog list check source changelog below
+* Latest RR and CM/Los bugs fix and improves and all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page189#post72462480)
+
 May-18-2017
 ====================
 * Add a new Notification Led support, this will honer the blink option selected and will blink on any device (at least is what I expect, works fine here) has the same set backs as previously, led will stop blink when device is at sleep, after removing a notification when led is blinking the led may stay on for a few seconds.
