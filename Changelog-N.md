@@ -8,6 +8,12 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+June-03-2017
+====================
+* For complete changelog list check source changelog below
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page154#post72535295)
+
 May-18-2017
 ====================
 * Add a new Notification Led support, this will honer the blink option selected and will blink on any device (at least is what I expect, works fine here) has the same set backs as previously, led will stop blink when device is at sleep, after removing a notification when led is blinking the led may stay on for a few seconds.
