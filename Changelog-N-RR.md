@@ -8,6 +8,12 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+June-17-2017
+====================
+* For complete changelog list check source changelog below
+* Latest RR and CM/Los bugs fix and improves and all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page195#post72706758)
+
 June-10-2017
 ====================
 * For complete changelog list check source changelog below
