@@ -170,8 +170,4 @@ Dec-01-2016
 * Latest RR and CM bugs fix and improves + kernel individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
 * [XDA Post](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)
 
-* [Quark: disable charging/trigger for led full](https://github.com/search?q=Quark: disable charging/trigger for led full&type=Commits)
-
-* [Quark: disable charging/trigger for led full](https://github.com/search?q=Quark: disable charging/trigger for led full&type=Commits)
-
-* [Revert "Quark: CMActions: don't activate Double-twist when prox covered"](https://github.com/search?q=Revert "Quark: CMActions: don't activate Double-twist when prox covered"&type=Commits)
+* [Quark: disable charging/trigger for led full](https://github.com/search?q=Quark:%20disable%20charging/trigger%20for%20led%20full&type=Commits)
