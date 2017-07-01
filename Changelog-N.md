@@ -11,7 +11,7 @@ Device specific changelog and resume:
 July-01-2017
 ====================
 * Fix Bluetooth enable after a disable
-* Add clickable changes on the source changelog (Use ctrl+ click to open on a new tab and be aware some changes may not display, because this is a search base on the commit mensagem and if the commit is new it may not show on Search)
+* Add clickable changes on the source changelog for the last 10 days (Use ctrl+ click to open on a new tab and be aware some changes may not display, because this is a search base on the commit mensagem and if the commit is new it may not show on Search)
 * For complete changelog list check source changelog below
 * Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
 * [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page159#post72874492)
