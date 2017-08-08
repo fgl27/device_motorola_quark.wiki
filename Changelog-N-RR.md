@@ -8,6 +8,15 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+August-08-2017
+====================
+* Latest RR and Android version
+* Latest kernel Security path
+* General kernel change to improve performance and battery
+* For complete changelog list check source changelog below
+* Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page217#post73330185)
+
 August-01-2017
 ====================
 * For complete changelog list check source changelog below
