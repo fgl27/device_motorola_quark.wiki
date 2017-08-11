@@ -10,7 +10,7 @@ Device specific changelog and resume:
 
 August-11-2017
 ====================
-* Fix encryption Nougat
+* Fix encryption on Nougat
 * Fix some random apps crash demanding do a wipe of Dalvik art cache and cache after flashing so this fix have full effects if problem find after do a clean install
 * General kernel improve
 * Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
