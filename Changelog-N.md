@@ -8,6 +8,15 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+August-11-2017
+====================
+* Fix encryption on Nougat
+* Fix some random apps crash demanding do a wipe of Dalvik art cache and cache after flashing so this fix have full effects if problem find after do a clean install
+* General kernel improve
+* For complete changelog list check source changelog below
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page168#post73366186)
+
 August-08-2017
 ====================
 * Latest Android version
