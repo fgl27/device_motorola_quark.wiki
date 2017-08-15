@@ -8,6 +8,11 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+August-15-2017
+====================
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page169#post73415783)
+
 August-12-2017
 ====================
 * The crash of crDRoid Settings is fixed on this version
