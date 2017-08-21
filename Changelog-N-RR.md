@@ -8,6 +8,13 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+August-21-2017
+====================
+* Fix h265 hardware decoded reboot
+* For complete changelog list check source changelog below
+* Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page222#post73484249)
+
 August-15-2017
 ====================
 * For complete changelog list check source changelog below
