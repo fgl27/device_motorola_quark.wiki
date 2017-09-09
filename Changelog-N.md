@@ -8,6 +8,13 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+September-08-2017
+====================
+* Fix wifi tile on/off state
+* For complete changelog list check source changelog below
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page174#post73721872)
+
 September-06-2017
 ====================
 * For complete changelog list check source changelog below
