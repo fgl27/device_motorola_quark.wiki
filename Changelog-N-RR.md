@@ -8,6 +8,14 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+September-17-2017
+====================
+* Fix conflict of battery led full charge and notification led (necessary to disable and re-enable the featuring in the KA app)
+* Improve notification led
+* For complete changelog list check source changelog below
+* Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page244#post73829397)
+
 September-12-2017
 ====================
 * For complete changelog list check source changelog below
