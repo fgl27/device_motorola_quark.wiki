@@ -8,6 +8,16 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+September-19-2017
+====================
+* Prevent battery status reset after a reboot when battery is above 90%, it will only reset if battery is 99% or higher
+* Enable "Easy tile add" by default to add a tile with one click instead of dragging, as dragging some times doesn't work
+* Enable WiFi, Bluetooth east toggle and Advanced data tile by default and
+* All tile related changes can be easy changed via Settings > Quick Settings > advanced, this changes may only show effect if you clean install, if one of this changed featuring stop work on a dirty flash of this version disable/enable or vice versa must make it reset and get back to work.
+* For complete changelog list check source changelog below
+* Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page247#post73856063)
+
 September-17-2017
 ====================
 * Fix conflict of battery led full charge and notification led (necessary to disable and re-enable the featuring in the KA app)
