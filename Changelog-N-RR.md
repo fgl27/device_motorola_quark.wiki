@@ -12,7 +12,7 @@ September-19-2017
 ====================
 * Prevent battery status reset after a reboot when battery is above 90%, it will only reset if battery is 99% or higher
 * Enable "Easy tile add" by default to add a tile with one click instead of dragging, as dragging some times doesn't work
-* Enable WiFi, Bluetooth east toggle and Advanced data tile by default
+* Enable WiFi, Bluetooth "easy toggle" and "Advanced data tile" by default
 * All tile related changes can be easy changed via Settings > Quick Settings > advanced, this changes may only show effect if you clean install, if one of this changed featuring stop work on a dirty flash of this version disable/enable or vice versa must make it reset and get back to work.
 * For complete changelog list check source changelog below
 * Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
