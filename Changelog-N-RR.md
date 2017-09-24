@@ -8,6 +8,13 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+September-24-2017
+====================
+* Prevent eco on voice/video call
+* For complete changelog list check source changelog below
+* Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page250#post73916475)
+
 September-19-2017
 ====================
 * Prevent battery status reset after a reboot when battery is above 90%, it will only reset if battery is 99% or higher
