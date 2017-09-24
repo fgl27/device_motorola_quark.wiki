@@ -8,6 +8,15 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+September-24-2017
+====================
+* Fix reported bugs
+* Prevent battery status reset after a reboot when battery is above 90%, it will only reset if battery is 99% or higher
+* Prevent eco on voice/video call
+* For complete changelog list check source changelog below
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page176#post73916451)
+
 September-17-2017
 ====================
 * Fix conflict of battery led full charge and notification led (necessary to disable and re-enable the featuring in the KA app)
