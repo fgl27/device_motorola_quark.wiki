@@ -8,6 +8,14 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+September-30-2017
+====================
+* Integrate more settings activities with themes
+* Enable OLED BurnIn protection
+* For complete changelog list check source changelog below
+* Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page254#post73988616)
+
 September-26-2017
 ====================
 * There is a new option to change system color without substratum themes, in Settings > Configurations > interface > Theme (check XDA Post for ss)
