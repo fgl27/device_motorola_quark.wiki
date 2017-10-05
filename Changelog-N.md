@@ -8,6 +8,14 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+October-05-2017
+====================
+* Fix stereo recording from kernel side
+* Improve led notification support (check XDA Post for explanation on this is working)
+* For complete changelog list check source changelog below
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page176#post74046462)
+
 September-24-2017
 ====================
 * Fix reported bugs
