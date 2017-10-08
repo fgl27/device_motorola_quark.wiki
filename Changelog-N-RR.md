@@ -8,6 +8,13 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+October-08-2017
+====================
+* Change the ROM tipe to Mod to indicate that the source is modify the source changelog contains all changes.
+* Add Notification Led enable brightness level support, check XDA post to see how it works
+* Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page258#post74082760)
+
 October-01-2017
 ====================
 * Fix settings crash
