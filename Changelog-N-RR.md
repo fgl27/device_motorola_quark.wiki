@@ -8,6 +8,17 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+October-17-2017
+====================
+* Prevent haptic feedback (vibrate on tap = enable) from hw keys when the screen if off and DT2W is on
+* Major improves to LMK related
+* Update ION Memory Manager driver
+* Update and enable ZRAM and KSM kernel drivers by default
+* Update LMK kernel driver, enable adaptive LMK and improves to vmpressure
+General improves, security patches and bugs fixes
+* Latest RR and CM/Los bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page263#post74196498)
+
 October-08-2017
 ====================
 * Change the ROM type to Mod to indicate that the source is modify the source changelog contains all changes.
