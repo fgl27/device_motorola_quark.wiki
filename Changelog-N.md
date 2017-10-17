@@ -8,6 +8,19 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+October-17-2017
+====================
+* Prevent haptic feedback (vibrate on tap = enable) from hw keys when the screen if off and DT2W is on
+* Major improves to LMK related
+* Update ION Memory Manager driver
+* Update and enable ZRAM and KSM kernel drivers by default
+* Update LMK kernel driver, enable adaptive LMK and improves to vmpressure
+* Add Notification Led enable brightness level support, check XDA post to see how it works
+* Enable OLED BurnIn protection
+* For complete changelog list check source changelog below
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page179#post74196713)
+
 October-05-2017
 ====================
 * Fix stereo recording from kernel side
