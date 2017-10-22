@@ -8,6 +8,14 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+October-22-2017
+====================
+* Kernel Update sdcardfs and f2fs drivers
+* Kernel General improves for zram plus bug fixes
+* ROM General improves, security patches and bugs fixes
+* Latest RR and LOS bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page266#post74255754)
+
 October-17-2017
 ====================
 * Prevent haptic feedback (vibrate on tap = enable) from hw keys when the screen if off and DT2W is on
