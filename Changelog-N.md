@@ -8,6 +8,15 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+October-24-2017
+====================
+* Kernel Update sdcardfs and f2fs drivers
+* Kernel General improves for zram plus bug fixes
+* ROM General improves, security patches and bugs fixes
+* For complete changelog list check source changelog below
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page180#post74278621)
+
 October-17-2017
 ====================
 * Prevent haptic feedback (vibrate on tap = enable) from hw keys when the screen if off and DT2W is on
