@@ -8,6 +8,14 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+October-29-2017
+====================
+* Kernel Add a separated notification led brightness path this prevents conflit that can make the led stay always on during a notification.
+* Kernel Reset max frequency when BCL is deactivated
+* ROM General improves, security patches and bugs fixes
+* Latest RR and LOS bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page268#post74337249)
+
 October-22-2017
 ====================
 * Kernel Update sdcardfs and f2fs drivers
