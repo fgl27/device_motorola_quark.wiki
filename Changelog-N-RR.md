@@ -8,7 +8,7 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
-October-29-2017
+November-04-2017
 ====================
 * Show Turbo charging status on lockscreen
 * Set default LMK valuer higher to prevent random slowdowns
