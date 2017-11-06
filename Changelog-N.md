@@ -8,6 +8,14 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+November-04-2017
+====================
+* Show Turbo charging status on lockscreen
+* Set default LMK valuer higher to prevent random slowdowns
+* For complete changelog list check source changelog below
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page181#post74427479)
+
 October-29-2017
 ====================
 * Kernel Add a separated notification led brightness path this prevents conflict that can make the led stay always on during a notification.
