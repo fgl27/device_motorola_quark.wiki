@@ -8,6 +8,13 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+November-11-2017
+====================
+* Linux update 3.10.108
+* Latest kernel security patches
+* Latest RR and LOS bugs fix and improves, all individual changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page274#post74479963)
+
 November-04-2017
 ====================
 * Show Turbo charging status on lockscreen
