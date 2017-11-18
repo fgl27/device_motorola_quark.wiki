@@ -8,7 +8,14 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
-November-04-2017
+November-18-2017
+====================
+* Linux update 3.10.108
+* Latest kernel security patches
+* Latest CR and CM/Los bugs fix and improves and all individual changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page184#post74555274)
+
+November-06-2017
 ====================
 * Show Turbo charging status on lockscreen
 * Set default LMK valuer higher to prevent random slowdowns
