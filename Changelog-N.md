@@ -8,6 +8,12 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+December-12-2017
+====================
+* Latest kernel security patches
+* Latest CR and CM/Los bugs fix and improves and all individual device changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page186#post74826020)
+
 November-18-2017
 ====================
 * Linux update 3.10.108
