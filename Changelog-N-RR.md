@@ -8,6 +8,12 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+January-24-2017
+====================
+* Latest kernel security patches
+* Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page303#post75321801)
+
 January-13-2017
 ====================
 * Add wireguard support
