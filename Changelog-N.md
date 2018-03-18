@@ -8,6 +8,15 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+March-17-2018
+====================
+* Latest kernel security patches
+* Add latest update to the kernel thermal driver (Intellithermal)
+* Add latest update to BCL
+* Add BCL Hotplug control
+* Latest CR and CM/Los bugs fix and improves and all individual device changes in [CRDroid Android Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_CR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-crdroid-android-t3491257/page189#post75933903)
+
 March-07-2018
 ====================
 * Latest kernel security patches
