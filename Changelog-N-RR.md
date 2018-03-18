@@ -8,6 +8,15 @@ Main changelog:
 ====================
 Device specific changelog and resume:
 
+March-17-2018
+====================
+* Latest kernel security patches
+* Add latest update to the kernel thermal driver (Intellithermal)
+* Add latest update to BCL
+* Add BCL Hotplug control
+* Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Nougat source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_N.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109/page319#post75933147)
+
 March-07-2018
 ====================
 * Latest kernel security patches
