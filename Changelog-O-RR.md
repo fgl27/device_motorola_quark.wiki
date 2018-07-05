@@ -7,7 +7,7 @@ Device specific changelog and resume:
 July-05-2018
 ====================
 * Enable Update app (Settings > configurations > + floating icon > Updates)
-* Fix audio in someapps
+* Fix audio for some apps
 * General improves and bug fixes
 * [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page5#post76995188)
 
