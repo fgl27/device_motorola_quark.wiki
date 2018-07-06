@@ -4,6 +4,12 @@
 ====================
 Device specific changelog and resume:
 
+July-06-2018
+====================
+* Improve Bluetooth and camera
+* General improves and bug fixes
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page5#post77005479)
+
 July-05-2018
 ====================
 * Enable Update app (Settings > configurations > + floating icon > Updates)
