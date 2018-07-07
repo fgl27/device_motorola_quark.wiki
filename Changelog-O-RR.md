@@ -4,6 +4,13 @@
 ====================
 Device specific changelog and resume:
 
+July-07-2018
+====================
+* Finished fixing Bluetooth audio
+* Fix the "The boot process may take two tries to finish" bug
+* General improves and bug fixes
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page6#post77012203)
+
 July-06-2018
 ====================
 * Improve Bluetooth and camera
