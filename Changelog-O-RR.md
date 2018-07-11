@@ -4,6 +4,12 @@
 ====================
 Device specific changelog and resume:
 
+July-11-2018
+====================
+* General improves and bug fixes
+* Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page8#post77048289)
+
 July-09-2018
 ====================
 * LockScreen Add the kernel fix that allow adding/removing lock screen pin/password on Oreo
