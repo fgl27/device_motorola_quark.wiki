@@ -12,7 +12,7 @@ July-13-2018
 * Add a quick tile Gestures tile to easy access the Gestures app
 * General improves and bug fixes
 * Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
-* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page190#post77062985)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page11#post77062988)
 
 July-11-2018
 ====================
