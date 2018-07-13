@@ -4,6 +4,16 @@
 ====================
 Device specific changelog and resume:
 
+July-13-2018
+====================
+* Update the kernel to a more stable version, it also gives a better performance
+* Fix camera crashes when taking a HDR picture
+* Fix missing gestures app in Settings > system > Gestures
+* Add a quick tile Gestures tile to easy access the Gestures app
+* General improves and bug fixes
+* Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/kernel-bhb27-kernel-t3207526/page190#post77062985)
+
 July-11-2018
 ====================
 * General improves and bug fixes
