@@ -4,6 +4,13 @@
 ====================
 Device specific changelog and resume:
 
+July-18-2018
+====================
+* Finished porting Selinux rulles for Oreo
+* General improves and bug fixes
+* Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page12#post77106763)
+
 July-13-2018
 ====================
 * Update the kernel to a more stable version, it also gives a better performance
