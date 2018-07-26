@@ -4,6 +4,13 @@
 ====================
 Device specific changelog and resume:
 
+July-26-2018
+====================
+* Build AOSP Calendar app
+* General improves and bug fixes
+* Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page17#post77173990)
+
 July-22-2018
 ====================
 * Revert the changes causing flipped screen in Multirom os charge only mode
