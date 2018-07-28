@@ -6,7 +6,6 @@ Device specific changelog and resume:
 
 July-28-2018
 ====================
-* Build AOSP Calendar app
 * Enable call recording, recommended set call recording Audio format to "AAC" for better players compatibility (Phone app > 3 dots > settings > Sounds and ... >  Call recording > AAC)
 * General audio improves
 * General improves and bug fixes
