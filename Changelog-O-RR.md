@@ -4,6 +4,15 @@
 ====================
 Device specific changelog and resume:
 
+July-28-2018
+====================
+* Build AOSP Calendar app
+* Enable call recording, recommended set call recording Audio format to "AAC" to better players compatibility (Phone app > 3 dots > settings > Sounds and ... >  Call recording > AAC)
+* General audio improves
+* General improves and bug fixes
+* Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page19#post77190598)
+
 July-26-2018
 ====================
 * Build AOSP Calendar app
