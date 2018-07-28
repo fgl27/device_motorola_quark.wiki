@@ -7,7 +7,7 @@ Device specific changelog and resume:
 July-28-2018
 ====================
 * Build AOSP Calendar app
-* Enable call recording, recommended set call recording Audio format to "AAC" to better players compatibility (Phone app > 3 dots > settings > Sounds and ... >  Call recording > AAC)
+* Enable call recording, recommended set call recording Audio format to "AAC" for better players compatibility (Phone app > 3 dots > settings > Sounds and ... >  Call recording > AAC)
 * General audio improves
 * General improves and bug fixes
 * Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
