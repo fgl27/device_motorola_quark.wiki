@@ -4,6 +4,13 @@
 ====================
 Device specific changelog and resume:
 
+August-01-2018
+====================
+* General audio improves
+* General improves and bug fixes
+* Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page24#post77224154)
+
 July-28-2018
 ====================
 * Enable call recording, recommended set call recording Audio format to "AAC" for better players compatibility (Phone app > 3 dots > settings > Sounds and ... >  Call recording > AAC)
