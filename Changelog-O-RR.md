@@ -6,7 +6,7 @@ Device specific changelog and resume:
 
 August-02-2018
 ====================
-* Fix settings crashes when opening developer options, the fix is only there after you do one reboot after flashing the new ROM version
+* Fix settings crashes when opening developer options, the fix is only active after you do one extra reboot after having flashing the new ROM version
 * Latest RR and LOS bugs fix and improves, all individual device changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/bhb27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
 * [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page26#post77234489)
 
