@@ -5,7 +5,7 @@
 * [Random Power off or reboots?](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#random-power-off-or-reboots)
 * [Bootloop to TWRP after a Factory Reset](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#bootloop-to-twrp-after-a-factory-reset-settingssystemreset-optionfactory-reset)
 * [Pictures access, view, sharing or related problem](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#pictures-access-view-sharing-or-related-problem)
-* [VVM XT1254 only:](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#vvm-xt1254-only)
+* [VVM for custom ROM XT1254 only](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#vvm-xt1254-only)
 * [Bug reports](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#bug-reports)
 #
 
@@ -60,7 +60,7 @@ You take a picture or a screenshot and can't see or share it with some apps, the
 
 This is a Nougat and newer OS issue, to play anything from a USB OTG device is needed proper permission, that is not simple can't be just given, as the app must request it before it can be given, so to play anything from a USB driver you need to find a proper app, this is a sample of one that works (JS USB OTG)[https://play.google.com/store/apps/details?id=com.jsolwindlabs.usbotgtrial]
 
-## VVM XT1254 only:
+## VVM for custom ROM XT1254 only:
 
 This is for custom ROM only, VVM app (VVM may only be accessible via play with the link, (VVM)[https://play.google.com/store/apps/details?id=com.motorola.visualvoicemail], VVM may not work correctly google has it on version is free and seems to work 100% (Google voice)[https://play.google.com/store/apps/details?id=com.google.android.apps.googlevoice], the in the ROM phone app also has a dedicated option for voice calls.
 
