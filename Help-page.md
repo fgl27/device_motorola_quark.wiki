@@ -20,7 +20,7 @@ To identify if the device random reboot or simply power it self off there is two
 
 **1)** If after the device goes black you can't power it up again without plunging the charger, then is because the battery is dead, even if yours battery had good % left before it shutdown yours battery is probably damage doesn't matter if the device/battery is new a battery can go bad simply by charging the device wrong, a wrong way to do it is let the device constantly go bellow 20% if charge as low you let it get worse yours battery will be over time.
 
-**2)**Check the boot reason prop "ro.boot.bootreason" if it is like the example bellow set to **power_key_press** the device didn't reboot it sled power off.
+**2)** Check the boot reason prop "ro.boot.bootreason" if it is like the example bellow set to **power_key_press** the device didn't reboot it sled power off.
 
 `[ro.boot.bootreason]: [power_key_press]`
 
