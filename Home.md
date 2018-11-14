@@ -1,8 +1,10 @@
-Welcome to the device_motorola_quark wiki!
+Welcome to the Quark wiki!
 
-# Quark tree
+# Quark trees
 
-* [Device Source](https://github.com/fgl27/device_motorola_quark)
+* [Device](https://github.com/fgl27/device_motorola_quark)
+* [Kernel](https://github.com/fgl27/BHB27Kernel)
+* [Vendor](https://github.com/fgl27/proprietary_vendor_motorola/)
 * [Resurrection Remix Source code](https://github.com/ResurrectionRemix)
 
 # XDA Thread
@@ -24,3 +26,5 @@ Welcome to the device_motorola_quark wiki!
 * [Marshmallow](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-M)
 * [Nougat](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-N-RR)
 * [Oreo](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-O-RR)
+
+# Also check on the side other useful pages for Quark.
