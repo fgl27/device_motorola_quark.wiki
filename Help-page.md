@@ -5,6 +5,7 @@
 * [Random Power off or reboots?](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#random-power-off-or-reboots)
 * [Bootloop to TWRP after a Factory Reset](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#bootloop-to-twrp-after-a-factory-reset-settingssystemreset-optionfactory-reset)
 * [Pictures access, view, sharing or related problem](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#pictures-access-view-sharing-or-related-problem)
+* [USB OTG player](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#usb-otg-player)
 * [VVM for custom ROM XT1254 only](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#vvm-xt1254-only)
 * [Bug reports](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#bug-reports)
 #
@@ -56,7 +57,7 @@ This is a Nougat and newer OS problem, it only happens if you are using a TWRP f
 One thing that I notice regarding permission is if you have a app that access a folder that was created in older OS this app may be able to access this folder but not fully access the files like the below example.
 You take a picture or a screenshot and can't see or share it with some apps, the simple fix is just erased/delete the folder with that problem for example the **DCIM** (camera folder) and or **Pictures** (Screenshot) folder under **Main storage** (or any folder were you face a picture or file access related problem), of course you can backup the files to another folders first using a file explorer that can see the files (maybe necessary one with ROOT access), then let the OS service recreate the folder, it will automatic recreates after you take a new picture or screenshot (or manually make the new folder if is a custom folder mane by you), test to see if the problematic app can see after.
 
-**USB OTG player:**
+## USB OTG player:
 
 This is a Nougat and newer OS issue, to play anything from a USB OTG device is needed proper permission, that is not simple can't be just given, as the app must request it before it can be given, so to play anything from a USB driver you need to find a proper app, this is a sample of one that works (JS USB OTG)[https://play.google.com/store/apps/details?id=com.jsolwindlabs.usbotgtrial]
 
