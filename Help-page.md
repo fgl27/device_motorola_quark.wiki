@@ -1,6 +1,6 @@
 # Below are some of the helps and or workarounds for the most occurring problems for Quark.
 
-**GPS / Radio:**
+## GPS / Radio:
 [HIDE]Changing/Updating the ROM may cause GPS lock problem, there is two separated help
 
 **option 1)** Install [GPS Status & Toolbox](https://play.google.com/store/apps/details?id=com.eclipsim.gpsstatus2), open the app, slide the left option and open "Manage A-GPS state" click in **Reset**, after repete the process and now click in **Download**, close the app after receive the OK, wait a few seconds and try a gps lock using the same app, if that doesn't help try again after a reboot, if that doesn't help go to **option 2** below
