@@ -59,11 +59,11 @@ You take a picture or a screenshot and can't see or share it with some apps, the
 
 ## USB OTG player:
 
-This is a Nougat and newer OS issue, to play anything from a USB OTG device is needed proper permission, that is not simple can't be just given, as the app must request it before it can be given, so to play anything from a USB driver you need to find a proper app, this is a sample of one that works (JS USB OTG)[https://play.google.com/store/apps/details?id=com.jsolwindlabs.usbotgtrial]
+This is a Nougat and newer OS issue, to play anything from a USB OTG device is needed proper permission, that is not simple can't be just given, as the app must request it before it can be given, so to play anything from a USB driver you need to find a proper app, this is a sample of one that works [JS USB OTG](https://play.google.com/store/apps/details?id=com.jsolwindlabs.usbotgtrial)
 
 ## VVM for custom ROM XT1254 only:
 
-This is for custom ROM only, VVM app (VVM may only be accessible via play with the link, (VVM)[https://play.google.com/store/apps/details?id=com.motorola.visualvoicemail], VVM may not work correctly google has it on version is free and seems to work 100% (Google voice)[https://play.google.com/store/apps/details?id=com.google.android.apps.googlevoice], the in the ROM phone app also has a dedicated option for voice calls.
+This is for custom ROM only, VVM app (VVM may only be accessible via play with the link, [VVM](https://play.google.com/store/apps/details?id=com.motorola.visualvoicemail), VVM may not work correctly google has it on version is free and seems to work 100% (Google voice)[https://play.google.com/store/apps/details?id=com.google.android.apps.googlevoice], the in the ROM phone app also has a dedicated option for voice calls.
 
 
 ## Bug reports:
