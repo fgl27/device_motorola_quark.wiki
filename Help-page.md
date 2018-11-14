@@ -3,7 +3,7 @@
 
 * [GPS / Radio](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#gps--radio)
 * [Random Power off or reboots?](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#random-power-off-or-reboots)
-* [Bootloop to TWRP after a Factory Reset (https://github.com/fgl27/device_motorola_quark/wiki/Help-page#bootloop-to-twrp-after-a-factory-reset-settingssystemreset-optionfactory-reset)
+* [Bootloop to TWRP after a Factory Reset](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#bootloop-to-twrp-after-a-factory-reset-settingssystemreset-optionfactory-reset)
 * [Pictures access, view, sharing or related problem](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#pictures-access-view-sharing-or-related-problem)
 * [VVM XT1254 only:](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#vvm-xt1254-only)
 * [Bug reports](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#bug-reports)
