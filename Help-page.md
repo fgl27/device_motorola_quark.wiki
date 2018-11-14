@@ -15,4 +15,24 @@ If after flashing the cleaner you find any problem related to lost of signal, re
 
 find the radio.img inside the stock ROM xml.zip, [some xml.zip and fastboot for windows can be found here (click here)](https://www.androidfilehost.com/?w=files&flid=39558)
 
+## Random Power off or reboots?
+To identify if the device random reboot or simply power it self off there is two ways.
 
+**1)** If after the device goes black you can't power it up again without plunging the charger, then is because the battery is dead, even if yours battery had good % left before it shutdown yours battery is probably damage doesn't matter if the device/battery is new a battery can go bad simply by charging the device wrong, a wrong way to do it is let the device constantly go bellow 20% if charge as low you let it get worse yours battery will be over time.
+
+**2)**Check the boot reason prop "ro.boot.bootreason" if it is like the example bellow set to **power_key_press** the device didn't reboot it sled power off.
+
+`[ro.boot.bootreason]: [power_key_press]`
+
+**Check the prop using :**
+Kernel Audiutor app > logs section > search in a log > mark getprop > search key word "reason".
+
+If the Random power off are related to battery, BCL can help mitigate the problem. 
+
+**BCL can be controlled via BHB27 kernel adiutor Power and battery section.**
+Lowering the BCL Max frequency or Making the number of hot unplugged core higher will help to mitigate the CPU power.
+But if the problem persist is necessary to change the BCL low and high voltage threshold to higher values to make BCL to start sooner, the recommendation is to set they to 3700mV (Low) and 4000mV(High) and if the problem is resolved after that, the device stops randomly power it self off, lower the values 100mv it until you find a perfect value, or if the problem persist make the values 100mV higher.
+
+Is also recommended to set the battery "Automatic power saver" from default 15% to a higher value, with is today max at 25%
+
+If the device did just reboot just share a log as recommended on the bottom of this help.
