@@ -63,7 +63,7 @@ This is a Nougat and newer OS issue, to play anything from a USB OTG device is n
 
 ## VVM for custom ROM XT1254 only:
 
-This is for custom ROM only, VVM app (VVM may only be accessible via play with the link, [VVM](https://play.google.com/store/apps/details?id=com.motorola.visualvoicemail), VVM may not work correctly google has it on version is free and seems to work 100% (Google voice)[https://play.google.com/store/apps/details?id=com.google.android.apps.googlevoice], the in the ROM phone app also has a dedicated option for voice calls.
+This is for custom ROM only, VVM app (VVM may only be accessible via play with this link [VVM](https://play.google.com/store/apps/details?id=com.motorola.visualvoicemail), but VVM may not work perfectly with custom ROM, google has it on version is free and seems to work 100% (Google voice)[https://play.google.com/store/apps/details?id=com.google.android.apps.googlevoice], the in the ROM phone app also has a dedicated option for voice calls.
 
 
 ## Bug reports:
