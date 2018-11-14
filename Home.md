@@ -7,13 +7,13 @@ Welcome to the Quark wiki!
 * [Vendor](https://github.com/fgl27/proprietary_vendor_motorola/)
 * [Resurrection Remix Source code](https://github.com/ResurrectionRemix)
 
-# XDA Thread
+# XDA Threads
 * [Lollipop](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
 * [Marshmallow](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232)
 * [Nougat](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)
 * [Oreo](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195)
 
-# Download:
+# Downloads
 
 * [Lollipop](https://www.androidfilehost.com/?w=files&flid=44839)
 * [Marshmallow](https://www.androidfilehost.com/?w=files&flid=44842)
