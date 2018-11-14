@@ -8,6 +8,8 @@ Welcome to the Quark wiki!
 * [Resurrection Remix Source code](https://github.com/ResurrectionRemix)
 * [LineageOS Source code](https://github.com/LineageOS/android)
 
+# [TWRP for Quark](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/)
+
 # XDA Threads
 * [Lollipop](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
 * [Marshmallow](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232)
