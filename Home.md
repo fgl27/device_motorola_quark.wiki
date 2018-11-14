@@ -20,5 +20,7 @@ Welcome to the device_motorola_quark wiki!
 
 #  Changelog
 
-*  [Lollipop](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-L)
-*  [Marshmallow](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-M)
+* [Lollipop](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-L)
+* [Marshmallow](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-M)
+* [Nougat](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-N-RR)
+* [Oreo](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-O-RR)
