@@ -2,20 +2,23 @@ Welcome to the device_motorola_quark wiki!
 
 # Quark tree
 
-
-* [Device Source](https://github.com/bhb27/device_motorola_quark)
+* [Device Source](https://github.com/fgl27/device_motorola_quark)
 * [Resurrection Remix Source code](https://github.com/ResurrectionRemix)
 
 # XDA Thread
 * [Lollipop](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-5-5-5-t3197643)
 * [Marshmallow](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232)
+* [Nougat](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)
+* [Oreo](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195)
 
 # Download:
 
 * [Lollipop](https://www.androidfilehost.com/?w=files&flid=44839)
 * [Marshmallow](https://www.androidfilehost.com/?w=files&flid=44842)
+* [Nougat](https://www.androidfilehost.com/?w=files&flid=133106)
+* [Oreo](https://www.androidfilehost.com/?w=files&flid=278356)
 
 #  Changelog
 
-*  [Lollipop](https://github.com/bhb27/device_motorola_quark/wiki/Changelog-L)
-*  [Marshmallow](https://github.com/bhb27/device_motorola_quark/wiki/Changelog-M)
+*  [Lollipop](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-L)
+*  [Marshmallow](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-M)
