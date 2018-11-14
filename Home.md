@@ -31,5 +31,3 @@ Welcome to the Quark wiki!
 * [Marshmallow](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-M)
 * [Nougat](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-N-RR)
 * [Oreo](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-O-RR)
-
-# Also check on the side other useful pages for Quark.
