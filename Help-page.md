@@ -2,7 +2,7 @@
 
 
 * [GPS / Radio](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#gps--radio)
-* [Random Power off or reboots?](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#gps--radio)
+* [Random Power off or reboots?](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#random-power-off-or-reboots)
 
 
 ## GPS / Radio:
