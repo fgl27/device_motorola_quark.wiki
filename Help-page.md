@@ -4,6 +4,7 @@
 * [GPS / Radio](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#gps--radio)
 * [Random Power off or reboots?](https://github.com/fgl27/device_motorola_quark/wiki/Help-page#random-power-off-or-reboots)
 
+#
 
 ## GPS / Radio:
 Changing/Updating the ROM may cause GPS lock problem, this also help in situations that the device after a boot up doesn't have a radio or show a missing SIM card.
