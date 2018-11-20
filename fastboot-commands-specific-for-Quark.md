@@ -4,26 +4,26 @@
 
 ## Resetting to stock ROM
 
-`mfastboot oem fb_mode_set `
-`mfastboot flash partition gpt.bin`
-`mfastboot flash radio radio.img`
-`mfastboot flash logo logo.bin`
-`mfastboot flash boot boot.img `
-`mfastboot flash recovery recovery.img `
-`mfastboot flash system system.img_sparsechunk.0`
-`mfastboot flash system system.img_sparsechunk1`
-`mfastboot flash system system.img_sparsechunk2`
-`mfastboot flash system system.img_sparsechunk3`
-`mfastboot flash system system.img_sparsechunk4`
-`mfastboot flash system system.img_sparsechunk5`
-`mfastboot flash system system.img_sparsechunk6`
-`mfastboot flash system system.img_sparsechunk7`
-`mfastboot flash system system.img_sparsechunk8`
-`mfastboot flash system system.img_sparsechunk9`
-`mfastboot flash system system.img_sparsechunk10`
-`mfastboot erase cache `
-`mfastboot erase userdata `
-`mfastboot erase clogo`
-`mfastboot oem fb_mode_clear `
-`mfastboot reboot`
+`fastboot oem fb_mode_set
+fastboot flash partition gpt.bin
+fastboot flash radio radio.img
+fastboot flash logo logo.bin
+fastboot flash boot boot.img
+fastboot flash recovery recovery.img
+fastboot flash system system.img_sparsechunk.0
+fastboot flash system system.img_sparsechunk1
+fastboot flash system system.img_sparsechunk2
+fastboot flash system system.img_sparsechunk3
+fastboot flash system system.img_sparsechunk4
+fastboot flash system system.img_sparsechunk5
+fastboot flash system system.img_sparsechunk6
+fastboot flash system system.img_sparsechunk7
+fastboot flash system system.img_sparsechunk8
+fastboot flash system system.img_sparsechunk9
+fastboot flash system system.img_sparsechunk10
+fastboot erase cache
+fastboot erase userdata
+fastboot erase clogo
+fastboot oem fb_mode_clear
+fastboot reboot`
 
