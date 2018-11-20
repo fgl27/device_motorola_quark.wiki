@@ -4,7 +4,7 @@
 
 ## Resetting to stock ROM
 
-Assuming the ROM you are flashing have system.img_sparsechunk file starting at 0 and ending at 10 we have:
+Assuming the ROM you are flashing have **system.img_sparsechunk** file starting at **0** and ending at **10** we have:
 
 	fastboot oem fb_mode_set
 	fastboot flash partition gpt.bin
@@ -29,4 +29,4 @@ Assuming the ROM you are flashing have system.img_sparsechunk file starting at 0
 	fastboot oem fb_mode_clear
 	fastboot reboot
 
-If the ROM you are using have less or more system.img_sparsechunk just adapt, also make shore to check if it start at 0 or 1 as some stock ROM have that diference.
+If the ROM you are using have less or more **system.img_sparsechunk** just adapt, also make shore to check if it start at **0** or **1** as some stock ROM have that diference.
