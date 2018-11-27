@@ -4,6 +4,12 @@
 ====================
 Device specific changelog and resume:
 
+November-27-2018
+====================
+* Fix a issue preventing some sensors to properly start at boot (Probably xt1225 only issue)
+* Latest RR and LOS bugs fix and improves plus all individual Quark changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/fgl27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page74#post78273630)
+
 November-24-2018
 ====================
 * Fix Time related issue, that causes time to be wrong some times, this also fixes TWRP backup showing 1970/01/xx as date for backups, but as TWRP dependes from the clock reference saved in Data partition, so if TWRP bootup with data erased or formatted the clock will be wrong, and gets fixes as sone as you reboot the system and reboots to TWRP.
