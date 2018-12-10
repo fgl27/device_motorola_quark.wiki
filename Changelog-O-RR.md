@@ -11,7 +11,7 @@ December-09-2018
 
 November-29-2018
 ====================
-* Give Moto camera DND permission to prevent crashes on video recording (if a dirty flash doesn't resolve the issue go to Settings > Apps & notification.. > Advanced > Special app access > Do Not Disturb access > Enable for camera app) On a clean install the permission is automatic given so not crashes
+* Give Moto camera DND permission to prevent crashes on video recording (if a dirty flash doesn't resolve the issue go to Settings > Apps & notification.. > Advanced > Special app access > Do Not Disturb access > Enable for camera app) On a clean install the permission is automatic given so no crashes
 * Latest RR and LOS bugs fix and improves plus all individual Quark changes in [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/fgl27/scripts/blob/master/etc/changelogs/Changelog_RR_O.md)
 * [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195/page75#post78295368)
 
