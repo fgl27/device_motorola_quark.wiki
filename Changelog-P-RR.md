@@ -7,4 +7,4 @@ Device specific changelog and resume:
 January-23-2019
 ====================
 * First release
-* [Resurrection Remix OS - Oreo source and Quark Changelog](https://github.com/fgl27/scripts/blob/master/etc/changelogs/Changelog_RR_P.md)
+* [Resurrection Remix OS - Pie source and Quark Changelog](https://github.com/fgl27/scripts/blob/master/etc/changelogs/Changelog_RR_P.md)
