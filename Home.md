@@ -15,6 +15,7 @@ Welcome to the Quark wiki!
 * [Marshmallow](http://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3316232)
 * [Nougat](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)
 * [Oreo](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195)
+* [Pie](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3893041)
 
 # [Help page](https://github.com/fgl27/device_motorola_quark/wiki/Help-page)
 
