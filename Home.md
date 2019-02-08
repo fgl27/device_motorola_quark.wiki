@@ -25,6 +25,7 @@ Welcome to the Quark wiki!
 * [Marshmallow](https://www.androidfilehost.com/?w=files&flid=44842)
 * [Nougat](https://www.androidfilehost.com/?w=files&flid=133106)
 * [Oreo](https://www.androidfilehost.com/?w=files&flid=278356)
+* [Pie](https://androidfilehost.com/?w=files&flid=289031)
 
 #  Changelog
 
@@ -32,3 +33,4 @@ Welcome to the Quark wiki!
 * [Marshmallow](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-M)
 * [Nougat](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-N-RR)
 * [Oreo](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-O-RR)
+* [Pie](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-P-RR)
