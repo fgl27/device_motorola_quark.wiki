@@ -1,6 +1,6 @@
 ![LOGO](https://raw.githubusercontent.com/fgl27/scripts/master/etc/images/1.jpg)
 
-[Resurrection Remix Oreo For Quark XDA thread](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3893041#post78745304)
+[Resurrection Remix Oreo For Quark XDA thread](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3893041)
 ====================
 Device specific changelog and resume:
 
