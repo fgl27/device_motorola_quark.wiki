@@ -6,7 +6,7 @@ Device specific changelog and resume:
 
 February-26-2019
 ====================
-* Change the gestures app name to Actions (Settings -> system -> Actions) similar to MotoActions and doesnot conflict with the gestures options that is in the same menu
+* Change the gestures app name to **Actions** (Settings -> system -> Actions) similar to **MotoActions** and doesnot conflict with the gestures options that is in the same menu
 * Improve camera slow motion recording
 * Latest RR and LOS bugs fix and improves plus all individual Quark changes in [Resurrection Remix OS - Pie source and Quark Changelog](https://github.com/fgl27/scripts/blob/master/etc/changelogs/Changelog_RR_P.md)
 * [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3893041/page16#post78995781)
