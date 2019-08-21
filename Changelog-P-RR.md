@@ -4,6 +4,11 @@
 ====================
 Device specific changelog and resume:
 
+August-16-2019
+====================
+* Latest RR and LOS bugs fix and improves plus all individual Quark changes in [Resurrection Remix OS - Pie source and Quark Changelog](https://github.com/fgl27/scripts/blob/master/etc/changelogs/Changelog_RR_P.md)
+* [XDA Post](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3893041/post80082304#post80082304)
+
 July-23-2019
 ====================
 * Latest RR and LOS bugs fix and improves plus all individual Quark changes in [Resurrection Remix OS - Pie source and Quark Changelog](https://github.com/fgl27/scripts/blob/master/etc/changelogs/Changelog_RR_P.md)
