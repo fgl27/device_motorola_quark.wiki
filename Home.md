@@ -5,7 +5,6 @@ Welcome to the Quark wiki!
 * [Device](https://github.com/fgl27/device_motorola_quark)
 * [Kernel](https://github.com/fgl27/BHB27Kernel)
 * [Vendor](https://github.com/fgl27/proprietary_vendor_motorola/)
-* [Resurrection Remix Source code](https://github.com/ResurrectionRemix)
 * [LineageOS Source code](https://github.com/LineageOS/android)
 
 # [TWRP for Quark](https://forum.xda-developers.com/moto-maxx/orig-development/recovery-twrp-2-8-7-0-touch-recovery-t3180308/)
