@@ -16,6 +16,7 @@ Welcome to the Quark wiki!
 * [Nougat](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3511109)
 * [Oreo](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3811195)
 * [Pie](https://forum.xda-developers.com/moto-maxx/development/rom-resurrection-remix-t3893041)
+* [Android 10](https://forum.xda-developers.com/moto-maxx/development/rom-lineageos-t4039895)
 
 # [Help page](https://github.com/fgl27/device_motorola_quark/wiki/Help-page)
 
@@ -26,6 +27,7 @@ Welcome to the Quark wiki!
 * [Nougat](https://www.androidfilehost.com/?w=files&flid=133106)
 * [Oreo](https://www.androidfilehost.com/?w=files&flid=278356)
 * [Pie](https://androidfilehost.com/?w=files&flid=289031)
+* [Android 10](https://drive.google.com/drive/folders/138u-Uy-7uyUpgWnGn2_1Rs4pL8LOU_ot)
 
 #  Changelog
 
@@ -34,3 +36,5 @@ Welcome to the Quark wiki!
 * [Nougat](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-N-RR)
 * [Oreo](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-O-RR)
 * [Pie](https://github.com/fgl27/device_motorola_quark/wiki/Changelog-P-RR)
+* [Android 10](https://github.com/fgl27/scripts/blob/master/etc/changelogs/Changelog_L_Q.md)
+
